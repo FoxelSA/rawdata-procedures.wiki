@@ -20,16 +20,9 @@ The libcsps comes with the following dependencies :
 
 To clone the repository, use the command : 
 
-    git clone git@github.com:FoxelSA/libcsps.git --recursive
-    cd libcsps
-    git checkout v0.1
+    git clone git@github.com:FoxelSA/rawdata-procedures.git
+    cd rawdata-procedures
 
-To build the binaries using make, use the command : 
+To build the binaries directory using make, use the command : 
 
     make clean && make all
-
-To generate the documentation, use the command : 
-
-    make documentation
-
-When documentation is generated, the previous one is preliminary removed.
