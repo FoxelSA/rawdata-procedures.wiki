@@ -16,6 +16,8 @@ The libcsps comes with the following dependencies :
 
 * __GNU Bash__ <[Bash website](https://www.gnu.org/software/bash/bash.html)>
 
+* __csps-suite alpha (master)__ <[github repository](https://github.com/niam-foxel/csps-suite)>
+
 ## Compilation
 
 To clone the repository, use the command : 
