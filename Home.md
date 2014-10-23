@@ -14,11 +14,7 @@ The rawdata-procedures is currently in alpha (master). The master branch contain
 
 The libcsps comes with the following dependencies : 
 
-* __libinter 0.2 (v0.2)__ <[github repository](https://github.com/FoxelSA/libinter/tree/v0.2)> (provided as sub-module)
-
-Documentation is build using doxygen : 
-
-* __doxygen__ <[doxygen website](http://www.stack.nl/~dimitri/doxygen/)>
+* __GNU Bash__ <[Bash website](https://www.gnu.org/software/bash/bash.html)>
 
 ## Compilation
 
