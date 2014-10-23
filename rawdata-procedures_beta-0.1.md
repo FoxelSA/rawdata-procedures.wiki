@@ -42,6 +42,20 @@ This script as switches incompatibilities. If the _--download_ switch is given, 
 
 ## Demonstration
 
+The standard usage of the script is illustrated as follows : 
+
+    rawdata-procedure --download
+
+This will performs all steps from raw download from the camera to the generation of the jp4 image previews. If the script have already been exectuted using : 
+
+    rawdata-procedure --download --no-split
+
+which stops the procedure before _mov_ file splitting, to restart the procedure from last state, simply use : 
+
+    rawdata-procedure --mac-address MAC --master-timestamp TIMESTAMP
+
+where _MAC_ and _TIMESTAMP_ are known from download procedure.
+
 ## Compilation
 
 The scripts can be moved to binaries directory using its specific makefile by simply typing in its base directory :
