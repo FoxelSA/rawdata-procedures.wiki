@@ -46,7 +46,18 @@ The _rawdata-procedures_ script expect the following parameters :
 
     This argument allows to specify the segment allocation timestamp.
 
-This script as switches incompatibilities. If the _--download_ switch is given, it is forbidden to specify a camera MAC address and/or a master timestamp. The countrary is also true, if _--download_ switch is not given, both camera MAC address and master timestamp have to be given.
+If the _--download_ switch is given, it is forbidden to specify a camera MAC address and/or a master timestamp. The countrary is also true, if _--download_ switch is not given, both camera MAC address and master timestamp have to be given.
+
+In order to allow sub-scripts to recieve specific arguments and parameters, the super-script just ignore arguments that are not in the previous list, but broadcast them to the sub-scripts. The following list gives the accepted parameters : 
+
+    --no-debayer (swicth)
+
+    This switch ask for gray-scale previews of jp4 images.
+
+    --threads
+
+    This argument allows to specify processor count in case
+    sub-scripts are able to manage multithreading.
 
 ## Demonstration
 
