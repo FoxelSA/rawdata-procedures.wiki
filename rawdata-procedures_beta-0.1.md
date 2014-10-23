@@ -75,7 +75,8 @@ which stops the procedure before _mov_ file splitting, to restart the procedure 
 
 where _MAC_ and _TIMESTAMP_ are known from download procedure. If the restart command is given by : 
 
-    rawdata-procedure --mac-address MAC --master-timestamp TIMESTAMP_M --segment-timestamp TIMESTAMP_S
+    rawdata-procedure --mac-address MAC --master-timestamp TIMESTAMP_M \
+                      --segment-timestamp TIMESTAMP_S
 
 the continuation of the procedure apply only on the specified segment.
 
