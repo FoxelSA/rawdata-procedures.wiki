@@ -56,8 +56,8 @@ In order to allow sub-scripts to recieve specific arguments and parameters, the 
 
     --threads
 
-    This argument allows to specify processor count in case
-    sub-scripts are able to manage multithreading.
+    This argument allows to specify processor count in case sub-scripts
+    are able to manage multithreading.
 
 ## Demonstration
 
