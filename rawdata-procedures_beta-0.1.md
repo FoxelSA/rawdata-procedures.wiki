@@ -1,0 +1,51 @@
+## Overview
+
+The _rawdata-procedures_ script is the central, or super-script, of the _rawdata-procedure_ scripts suite. Its role is to manage sub-scripts of the suite in order to perform cameras raw data processing.
+
+## Usage
+
+The _rawdata-procedures_ script expect the following parameters : 
+
+    --download (switch)
+
+    If this switch is given, the download procedure is called in the first
+    place.
+
+    --no-split (switch)
+
+    If this switch is given, the procedure stops just before mov file
+    splitting in jp4 files.
+
+    --no-preview (switch)
+
+    If this switch is given, the procedure stops just before jp4 images
+    previews creation.
+
+    --mount-point
+
+    This allows to specify the mount point of the standard data directory
+    structure on the local computer. The default value is /data/.
+
+    --mac-address
+
+    This argument allows to specify the camera MAC address.
+
+    --master-timestamp
+
+    This argument allows to specify the master allocation timestamp.
+
+    --segment-timestamp
+
+    This argument allows to specify the segment allocation timestamp.
+
+This script as switches incompatibilities. If the _--download_ switch is given, it is forbidden to specify a camera MAC address and/or a master timestamp. The countrary is also true, if _--download_ switch is not given, both camera MAC address and master timestamp have to be given.
+
+## Demonstration
+
+## Compilation
+
+The scripts can be moved to binaries directory using its specific makefile by simply typing in its base directory :
+
+	make clean && make all
+
+The scripts are placed in the local bin directory and is not copied in the rawdata-procedures main bin directory.
