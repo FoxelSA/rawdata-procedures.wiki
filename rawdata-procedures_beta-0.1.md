@@ -8,7 +8,7 @@ After that, auto-segmentation takes place in order to split the raw data in thei
 
 The next step consists in creation of the map of the jp4 positions in their mov files. On this basis, the procedure continues with creation of hard-links to mov files in segment allocations in order to know, for each segments, which mov files have to be considered.
 
-The mov files splitting occurs after hard-linking and proceed to jp4 file extraction in order to retrieve images of each segments. Because of hardware, the next step is about incomplete camera record trashing in order to keep only jp4 files that are able to induce panoramas. The final step is jp4 image previews generation.
+The mov files splitting procedure occurs after hard-linking and proceed to jp4 file extraction in order to retrieve segment allocations images. Because of hardware, the next step is about incomplete camera record trashing in order to keep only jp4 files that are able to induce panoramas. The final step is jp4 image previews generation.
 
 ## Usage
 
