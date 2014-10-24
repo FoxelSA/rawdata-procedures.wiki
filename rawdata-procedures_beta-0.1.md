@@ -6,7 +6,7 @@ The procedure starts with camera raw data downloading in a temporary directory b
 
 After that, auto-segmentation takes place in order to split the raw data in their natural segmentation defined by the camera logs-files. This procedure is then responsible for segment master allocation and segment allocations directories creation.
 
-The next step consists in map of the jp4 positions in the mov files creation. On this basis, the procedure continues with hard-links of mov files in order to know for each segments, which mov files are concerned in order to made mov files splitting possible in segments.
+The next step consists in creation of the map of the jp4 positions in their mov files. On this basis, the procedure continues with hard-links of mov files in order to know for each segments, which mov files are concerned in order to made mov files splitting possible in segments.
 
 The mov files splitting occurs after hard-linking and proceed to jp4 file extraction in order to retrieve images of each segments. Because of hardware, the next step is about incomplete camera record trashing in order to keep only jp4 files that are able to induce panoramas. The final step is jp4 image previews generation.
 
