@@ -1,6 +1,6 @@
 ## Overview
 
-The _rawdata-autoseg_ sub-script is dedicated to proceed to master allocation auto segmentation. It starts by camera logs-files verification and validation in order to remove any kind of discrepancy. The validated logs-files are then analyzed to detect natural segmentation of the different camera capture sessions. The segments are then broadcasted in their standard segment master folder. Each segment is the broadcasted in its relative segment directory.
+The _rawdata-autoseg_ sub-script is dedicated to proceed to master allocation auto segmentation. It starts by camera logs-files verification and validation in order to remove any kind of discrepancy. The validated logs-files are then analyzed to detect natural segmentation of the different camera capture sessions. The segments are then broadcasted in their respective segment allocation folder contained in the sgement master allocation.
 
 ## Usage
 
