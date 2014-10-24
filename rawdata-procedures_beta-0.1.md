@@ -2,7 +2,7 @@
 
 The _rawdata-procedures_ script is the central, or super-script, of the _rawdata-procedure_ scripts suite. Its role is to manage sub-scripts of the suite in order to perform cameras raw data processing.
 
-The procedure starts with camera raw data downloading in a temporary directory before to be moved in its master allocation. The camera MAC address and the master timestamp are retrieved during this procedure.
+The procedure starts with camera raw data downloading in a temporary directory before to be moved in its master allocation. The camera MAC address and the master timestamp, which defines the master allocation, are retrieved during this procedure.
 
 After that, auto-segmentation takes place in order to split the raw data in their natural segmentation defined by the camera logs-files. This procedure is then responsible for segments directories creation in the standard master directory.
 
