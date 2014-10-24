@@ -69,7 +69,7 @@ This will performs all steps from raw download from the camera to the generation
 
     rawdata-procedure --download --no-split
 
-which stops the procedure before _mov_ file splitting, to restart the procedure from last state, simply use : 
+which stops the procedure before _mov_ files splitting, restarting of the procedure from last state is obtained using : 
 
     rawdata-procedure --mac-address MAC --master-timestamp TIMESTAMP
 
