@@ -78,7 +78,7 @@ where _MAC_ and _TIMESTAMP_ are known from download procedure. If the restart co
     rawdata-procedure --mac-address MAC --master-timestamp TIMESTAMP_M \
                       --segment-timestamp TIMESTAMP_S
 
-the continuation of the procedure apply only on the specified segment.
+the continuation of the procedure apply only on the specified (_TIMESTAMP_S_) segment allocation.
 
 ## Compilation
 
