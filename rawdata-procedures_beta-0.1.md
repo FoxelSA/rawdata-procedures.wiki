@@ -48,7 +48,7 @@ The _rawdata-procedures_ script expect the following parameters :
 
 If the _--download_ switch is given, it is forbidden to specify a camera MAC address and/or a master timestamp. The countrary is also true, if _--download_ switch is not given, both camera MAC address and master timestamp have to be given.
 
-In order to allow sub-scripts to recieve specific arguments and parameters, the super-script just ignore arguments that are not in the previous list, but broadcast them to the sub-scripts. The following list gives the accepted parameters : 
+Because sub-scripts can expect more parameters, that are directly related to their task, this super-script ignore arguments and parameters that are different of those given above, but broadcast them to the called sub-scripts. Those arguments and parameters are summurized here : 
 
     --no-debayer (swicth)
 
