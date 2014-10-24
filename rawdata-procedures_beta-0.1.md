@@ -57,7 +57,7 @@ Because sub-scripts can expect more parameters, that are directly related to the
     --threads
 
     This argument allows to specify processor count in case sub-scripts
-    are able to manage multithreading.
+    are able to manage multi-threading.
 
 ## Demonstration
 
