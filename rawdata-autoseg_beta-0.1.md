@@ -8,7 +8,7 @@ The _rawdata-autoseg_ script expect the following parameters :
 
     --download (switch)
 
-    If this switch is given the script knows that a segmentation is necessary,
+    If this switch is given, the script knows that a segmentation is necessary,
     even if a previous one was already performed with different master allocation
     directory content.
 
