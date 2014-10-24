@@ -16,6 +16,10 @@ The libcsps comes with the following dependencies :
 
 * __GNU Bash__ <[Bash website](https://www.gnu.org/software/bash/bash.html)>
 
+* __Python__ <[Python website](https://www.python.org/)>
+
+* __ExifRead__ <[ExifRead website](https://pypi.python.org/pypi/ExifRead)>
+
 * __csps-suite alpha (master)__ <[github repository](https://github.com/niam-foxel/csps-suite)>
 
 ## Compilation
