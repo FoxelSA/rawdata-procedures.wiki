@@ -34,7 +34,7 @@ Considering the following command :
                     --mac-address AA:BB:CC:DD:EE:FF \
                     --master-timestamp 1400686704
 
-the master allocation pointed by _1400686704_ timestamp is auto-segmented for the camera pointed by _AA:BB:CC:DD:EE:FF_ MAC address, the standard directory structure mount point being given by _/some/path/_.
+the master allocation of the camera pointed by the given MAC address and by the given master timestamp is auto-segmented, the standard directory structure mount point being given by _/some/path/_.
 
 ## Compilation
 
