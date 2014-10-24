@@ -4,7 +4,7 @@ The _rawdata-procedures_ script is the central, or super-script, of the _rawdata
 
 The procedure starts with camera raw data downloading in a temporary directory before to be moved in its master allocation. The camera MAC address and the master timestamp, which defines the master allocation, are retrieved during this procedure.
 
-After that, auto-segmentation takes place in order to split the raw data in their natural segmentation defined by the camera logs-files. This procedure is then responsible for segments directories creation in the standard master directory.
+After that, auto-segmentation takes place in order to split the raw data in their natural segmentation defined by the camera logs-files. This procedure is then responsible for segment master allocation and segment allocations directories creation.
 
 The next step consists to create a map of the jp4 positions in the mov files. On this basis, the procedure continues with hard-links of mov files in order to know for each segments, which mov files are concerned in order to made mov files splitting possible in segments.
 
