@@ -20,7 +20,7 @@ The libcsps comes with the following dependencies :
 
 * __ExifRead__ <[ExifRead website](https://pypi.python.org/pypi/ExifRead)>
 
-* __csps-suite alpha (master)__ <[github repository](https://github.com/niam-foxel/csps-suite)>
+* __csps-suite alpha (master@niam-foxel)__ <[github repository](https://github.com/niam-foxel/csps-suite)>
 
 ## Compilation
 
