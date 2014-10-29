@@ -1,6 +1,6 @@
 ## Overview
 
-This software is made to download data from [Elphel PHG cameras](http://www.elphel.com) equipped with single or multiple eSATA multiplexers.
+This software is intended to download data from [Elphel PHG cameras](http://www.elphel.com) equipped with single or multiple eSATA multiplexers.
 
 It is made in two parts:
 
