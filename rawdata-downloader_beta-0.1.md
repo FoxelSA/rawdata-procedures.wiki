@@ -30,6 +30,6 @@ This will create in the destination directory, a file named _<MAC_address>/info/
 
         rawdata-downloader <destination_path>
 
-On success, this will create in the destination directory, a sub-folder named _<MAC_address>/raw/sync/<first_timestamp>_ according to the ethernet mac address of the master camera and the oldest transferred mov timestamp , that will receive the remote ssd contents in sub-folders named <camera_index>/
+On success, this will create in the destination directory, a sub-folder named _<MAC_address>/raw/sync/&lt;first_timestamp>_ according to the ethernet mac address of the master camera and the oldest transferred mov timestamp , that will receive the remote ssd contents in sub-folders named &lt;camera_index>/
 
 Then the _mac address_ from the master camera and the _oldest timestamp transferred_ will be returned on stdout
