@@ -10,7 +10,7 @@ It is made in two parts:
  
 ## Installation
 
-On the machine where you connect the eSATA cables, you must install rawdata-download at the system level with: 
+On the machine where you connect the eSATA cables, you must install rawdata-download and the udev rule at the system level with: 
   
         sudo make install-system-tools
 
