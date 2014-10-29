@@ -1,8 +1,29 @@
 ## Overview
 
+The _rawdata-jp4preview_ script is used to create preview panoramas
+
 ## Usage
 
+    Usage: ./rawdata-jp4preview [OPTIONS]
+
+    [Required arguments]
+    -d --mount-point        Base mount directory
+    -m --mac-address        Camera MAC address
+    -t --master-timestamp   Master timestamp
+
+    [Optional arguments]
+    -h --help               Prints this
+    -s --segment-timestamp  Segment timestamp
+    -j --threads            Use GNU parallel with x threads
+    -n --no-split           Exit program
+    -b --no-debayer         Write grayscale images (without debayer)
+
 ## Demonstration
+
+The standard usage of the script is illustrated as follows : 
+
+    rawdata-jp4preview --mount-point MOUNT --mac-address MAC \ 
+    --master-timestamp TIMESTAMP_M
 
 ## Compilation
 
