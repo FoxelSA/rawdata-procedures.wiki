@@ -4,7 +4,7 @@ This software is made to download data from [Elphel PHG cameras](http://www.elph
 
 It is made in two parts:
 
-1. **rawdata-download** is the script that actually performs the copy, with the help of an udev rule. It must be installed by the superuser on the machine where you connect the eSATA cables .
+1. **rawdata-download** is the script that actually performs the copy, with the help of an udev rule to handle hot-swapping. It must be installed by the superuser on the machine where you connect the eSATA cables .
 
 2. **rawdata-downloader** (run in the context of the rawdata-procedures superscript) will run the rawdata-download script, move the rsync-ed files to their respective destinations, and set the target directories permissions. On success, the mac address from the master camera and the oldest timestamp transferred will be returned on stdout. rawdata-downloader must be run by the superuser.
  
