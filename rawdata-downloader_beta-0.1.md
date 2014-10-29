@@ -10,7 +10,7 @@ It is made in two parts:
  
 ## Installation
 
-1. On the machine where you connect the eSATA cables, you must install rawdata-download and the udev rule at the system level with: 
+1 - On the machine where you connect the eSATA cables, you must install rawdata-download and the udev rule at the system level with: 
   
         sudo make install-system-tools
 
@@ -24,7 +24,7 @@ You also need to resolve the following dependencies:
 * ssh
 * [sshall](https://github.com/luxigo/sshall) 
 
-2. The rawdata-downlader script can be copied from the src/bin to the ./bin directory with :
+2 - The rawdata-downlader script can be copied from the src/bin to the ./bin directory with :
 
         make install
 
