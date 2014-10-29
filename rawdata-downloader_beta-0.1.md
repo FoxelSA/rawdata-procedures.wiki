@@ -16,7 +16,7 @@ On the machine where you connect the eSATA cables, you must install rawdata-down
 
 The rawdata-downlader script can be copied from the src/bin to the ./bin directory with :
 
-	make all
+	make
 
 ## Prerequisite
 
