@@ -21,6 +21,13 @@ The _rawdata-jp4table_ script is used to create a relation table between JP4 fil
     rawdata-jp4table --mount-point MOUNT --mac-address MAC \ 
     --master-timestamp TIMESTAMP_M
 
+## Dependencies
+
+Open a terminal and execute the following commands to install required dependencies
+
+    sudo apt-get install python-pip
+    sudo pip install exifread
+
 ## Compilation
 
 The scripts can be moved to binaries directory using its specific makefile by simply typing in its base directory :
