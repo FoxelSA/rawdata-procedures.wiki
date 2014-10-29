@@ -44,4 +44,4 @@ This will create in the destination directory, a file named _&lt;MAC_address>/in
 
 On success, this will create in the destination directory, a set of folders named _&lt;MAC_address>/raw/sync/&lt;first_timestamp>/{0,...}_ that will receive the remote ssd contents.
 
-Then the script will return on stdout the _mac address_ from the master camera along with the _oldest timestamp transferred_.
+Then the script will return on stdout the &lt;_mac address_> from the master camera along with the &lt;_oldest timestamp transferred_>.
