@@ -1,13 +1,35 @@
 ## Overview
 
+This software is made to download data from [Elphel PHG cameras](http://www.elphel.com) equipped with single or multiple eSATA multiplexers.
+
+It is made in two parts:
+
+1. rawdata-download is the script that actually performs the copy, with the help of an udev rule. It must be installed by the superuser.
+
+2. rawdata-downloader (run in the context of the rawdata-procedures superscript) will run the rawdata-download script, move the rsync-ed files to their respective destinations, and set the target directories permissions. On success, the mac address from the master camera and the oldest timestamp transferred will be returned on stdout. rawdata-downloader must be run by the superuser.
+ 
+## Installation
+
+On the machine on which you connect the camera, you must install rawdata-download at the system level with: 
+  
+        sudo make install-system-tools
+
+The rawdata-downlader script can be copied from the src/bin to the ./bin directory with :
+
+	make all
+
+## Prerequisite
+
+Before running rawdata-downloader for the first time for a given camera unit, you must run "build-modules-list" on the machine on which the eSATA cables are connected:
+
+        build-modules-list <destination_path>
+
+This will create in the destination directory, a file named _<MAC_address>/info/rawdata-downloader/modules_ that will contain a table allowing to map the _camera modules_ indexes with the _multiplexer / ssd_ index pairs and _ssd serial numbers_.
+
 ## Usage
 
-## Demonstration
+        rawdata-downloader <destination_path>
 
-## Compilation
+On success, this will create in the destination directory, a sub-folder named _<MAC_address>/raw/sync/<first_timestamp>_ according to the ethernet mac address of the master camera and the oldest transferred mov timestamp , that will receive the remote ssd contents in sub-folders named <camera_index>/
 
-The scripts can be moved to binaries directory using its specific makefile by simply typing in its base directory :
-
-	make clean && make all
-
-The scripts are placed in the local bin directory and is not copied in the rawdata-procedures main bin directory.
+Then the _mac address_ from the master camera and the _oldest timestamp transferred_ will be returned on stdout
