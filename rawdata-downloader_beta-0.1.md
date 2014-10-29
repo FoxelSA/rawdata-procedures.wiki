@@ -4,13 +4,13 @@ This software is made to download data from [Elphel PHG cameras](http://www.elph
 
 It is made in two parts:
 
-1. rawdata-download is the script that actually performs the copy, with the help of an udev rule. It must be installed by the superuser.
+1. rawdata-download is the script that actually performs the copy, with the help of an udev rule. It must be installed by the superuser on the machine where you intend .
 
 2. rawdata-downloader (run in the context of the rawdata-procedures superscript) will run the rawdata-download script, move the rsync-ed files to their respective destinations, and set the target directories permissions. On success, the mac address from the master camera and the oldest timestamp transferred will be returned on stdout. rawdata-downloader must be run by the superuser.
  
 ## Installation
 
-On the machine on which you connect the camera, you must install rawdata-download at the system level with: 
+On the machine where you connect the camera, you must install rawdata-download at the system level with: 
   
         sudo make install-system-tools
 
@@ -20,7 +20,7 @@ The rawdata-downlader script can be copied from the src/bin to the ./bin directo
 
 ## Prerequisite
 
-Before running rawdata-downloader for the first time for a given camera unit, you must run "build-modules-list" on the machine on which the eSATA cables are connected:
+Before running rawdata-downloader for the first time for a given camera unit, you must run "build-modules-list" on the machine where the eSATA cables are connected:
 
         build-modules-list <destination_path>
 
