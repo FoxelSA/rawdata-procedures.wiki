@@ -1,8 +1,25 @@
 ## Overview
 
+The _rawdata-jp4table_ script is used to create a relation table between JP4 files and MOV files to determine which MOV contains specified JP4 files 
+
 ## Usage
 
+    Usage: ./rawdata-jp4table [OPTIONS]
+
+    [Required arguments]
+    -d --mount-point        Base mount directory
+    -m --mac-address        Camera MAC address
+    -t --master-timestamp   Master timestamp
+
+    [Optional arguments]
+    -j --threads            Jobs count (Threads)
+    -o --output             Show STDOUT logs
+    -h --help               Show this message
+
 ## Demonstration
+
+    rawdata-jp4table --mount-point MOUNT --mac-address MAC \ 
+    --master-timestamp TIMESTAMP_M
 
 ## Compilation
 
