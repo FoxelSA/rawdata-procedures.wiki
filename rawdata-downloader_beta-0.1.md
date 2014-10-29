@@ -45,3 +45,7 @@ This will create in the destination directory, a file named _&lt;mac_address>/in
 On success, this will create in the destination directory, a set of folders named _&lt;mac_address>/raw/sync/&lt;oldest_timestamp>/{0,...}_ that will receive the remote ssd contents.
 
 Then the script will return on stdout the &lt;_mac_address_> from the master camera along with the &lt;_oldest_timestamp_transferred_>.
+
+## Configuration
+
+Default values can be modified by editing /etc/defaults/rawdata-downloader
