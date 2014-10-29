@@ -24,7 +24,7 @@ Before running rawdata-downloader for the first time for a given camera unit, yo
 
         build-modules-list <destination_path>
 
-This will create in the destination directory, a file named _&lt;MAC_address>/info/rawdata-downloader/modules_ that will contain a table allowing to match the _camera modules_ indexes with the _multiplexer / ssd_ index pairs and _ssd_ serial numbers.
+This will create in the destination directory, a file named _&lt;MAC_address>/info/rawdata-downloader/modules_ with a table allowing to match the _camera modules_ indexes with the _multiplexer / ssd_ index pairs and _ssd_ serial numbers.
 
 ## Usage
 
