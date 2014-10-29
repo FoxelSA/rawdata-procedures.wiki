@@ -36,12 +36,12 @@ Before running rawdata-downloader for the first time for a given camera unit, yo
 
         build-modules-list <destination_path>
 
-This will create in the destination directory, a file named _&lt;mac address>/info/rawdata-downloader/modules_ with a table allowing to match the _camera modules_ indexes with the _multiplexer / ssd_ index pairs and _ssd_ serial numbers.
+This will create in the destination directory, a file named _&lt;mac_address>/info/rawdata-downloader/modules_ with a table allowing to match the _camera modules_ indexes with the _multiplexer / ssd_ index pairs and _ssd_ serial numbers.
 
 ## Usage
 
         rawdata-downloader <destination_path>
 
-On success, this will create in the destination directory, a set of folders named _&lt;mac address>/raw/sync/&lt;oldest timestamp>/{0,...}_ that will receive the remote ssd contents.
+On success, this will create in the destination directory, a set of folders named _&lt;mac_address>/raw/sync/&lt;oldest_timestamp>/{0,...}_ that will receive the remote ssd contents.
 
-Then the script will return on stdout the &lt;_mac address_> from the master camera along with the &lt;_oldest timestamp transferred_>.
+Then the script will return on stdout the &lt;_mac_address_> from the master camera along with the &lt;_oldest_timestamp_transferred_>.
