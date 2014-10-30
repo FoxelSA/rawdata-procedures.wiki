@@ -4,21 +4,38 @@ This software is intended to download data from [Elphel PHG cameras](http://www.
 
 It is made in two parts:
 
-1. **rawdata-download** is the script that actually performs the copy, with the help of an udev rule to handle hot-swapping. It must be installed by the superuser on the machine where you connect the eSATA cables .
+1. __rawdata-download__ is the script that actually performs the copy, with the help of an udev rule to handle hot-swapping. It must be installed by the superuser on the machine where you connect the eSATA cables.
 
-2. **rawdata-downloader** (run in the context of the rawdata-procedures superscript) will run the rawdata-download script, move the rsync-ed files to their respective destinations, and set the target directories permissions. On success, the mac address from the master camera and the oldest timestamp transferred will be returned on stdout. rawdata-downloader must be run by the superuser.
+2. __rawdata-downloader__ (run in the context of the rawdata-procedures super-script) will run the rawdata-download script, move the rsync-ed files to their respective destinations, and set the target directories permissions. On success, the MAC address from the master camera and the oldest timestamp transferred will be returned on stdout. rawdata-downloader must be run by the superuser.
 
-## Dependencies
+## Usage
 
-On the machine where you connect the eSATA cables, you must resolve the following dependencies:
-* udev
-* fsck.ext2
-* rsync
-* inotifywait
-* arp
-* wget
-* ssh
-* [sshall](https://github.com/luxigo/sshall) 
+The _rawdata-downloader_ script expect the following parameters : 
+
+    nothing (no argument script)
+
+    This allows to specify the camera directory mount point of the standard
+    data directory structure on the local computer.
+
+## Demonstration
+
+he standard usage of the script is illustrated as follows : 
+
+    rawdata-downloader /some/path/
+
+where the given path points the camera directory of the standard directory structure.
+
+## Compilation
+
+The scripts can be moved to binaries directory using its specific makefile by simply typing in its base directory :
+
+	make clean && make all
+
+The scripts are placed in the local bin directory and is not copied in the rawdata-procedures main bin directory.
+
+
+
+
 
 ## Installation
 
