@@ -22,7 +22,7 @@ The _rawdata-procedures_ has been validated for Ubuntu 14.04 LTS and comes with 
 * __libjpeg-turbo-progs__ 
 * __dcraw__
 
-Terminate the package installation executing the command : 
+Finish the package installation executing the command : 
 
     # pip install exifread
 
