@@ -16,6 +16,17 @@ The libcsps comes with the following dependencies :
 
 * __GNU Bash__ <[Bash website](https://www.gnu.org/software/bash/bash.html)>
 
+* __Linux Kernel__ <[Linux kernel website](https://www.kernel.org/)>
+
+* __udev__ <[]()>
+* fsck.ext2
+* rsync
+* inotifywait
+* arp
+* wget
+* ssh
+* [sshall](https://github.com/luxigo/sshall) 
+
 * __Python__ <[Python website](https://www.python.org/)>
 
 * __ExifRead__ <[ExifRead website](https://pypi.python.org/pypi/ExifRead)>
