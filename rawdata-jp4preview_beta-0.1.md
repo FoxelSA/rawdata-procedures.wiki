@@ -4,19 +4,40 @@ The _rawdata-jp4preview_ script is used to create preview panoramas
 
 ## Usage
 
-    Usage: ./rawdata-jp4preview [OPTIONS]
+The _rawdata-jp4preview_ script expect the following parameters : 
 
-    [Required arguments]
-    -d --mount-point        Base mount directory
-    -m --mac-address        Camera MAC address
-    -t --master-timestamp   Master timestamp
+    --mount-point/-d       
 
-    [Optional arguments]
-    -h --help               Prints this
-    -s --segment-timestamp  Segment timestamp
-    -j --threads            Use GNU parallel with x threads
-    -n --no-split           Exit program
-    -b --no-debayer         Write grayscale images (without debayer)
+    This allows to specify the mount point of the standard data directory
+    structure on the local computer.
+
+    --mac-address/-m
+
+    This argument allows to specify the camera MAC address.
+
+    --master-timestamp/-t
+
+    This argument allows to specify the master allocation timestamp.
+
+    --segment-timestamp/-s
+
+    This argument allows to specify the segment allocation timestamp.
+
+    --no-debayer/-b (switch)
+
+    This switch ask for gray-scale previews of jp4 images.
+
+    --no-split/-n (switch)
+
+    Exit the script.
+
+    --threads
+
+    Use GNU parallel with specified number of threads.
+
+    --help/-h               
+
+    Shows script help.
 
 ## Demonstration
 
