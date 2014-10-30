@@ -25,14 +25,13 @@ The _rawdata-autoseg_ script expect the following parameters :
 
     This argument allows to specify the master allocation timestamp.
 
-
 ## Demonstration
 
 Considering the following command : 
 
-    rawdata-autoseg --mount-point /some/path/ \
-                    --mac-address AA:BB:CC:DD:EE:FF \
-                    --master-timestamp 1400686704
+    $ rawdata-autoseg --mount-point /some/path/ \
+                      --mac-address AA:BB:CC:DD:EE:FF \
+                      --master-timestamp 1400686704
 
 the master allocation of the camera pointed by the given MAC address and by the given master timestamp is auto-segmented, the standard directory structure mount point being given by _/some/path/_.
 
@@ -40,6 +39,6 @@ the master allocation of the camera pointed by the given MAC address and by the 
 
 The scripts can be moved to binaries directory using its specific makefile by simply typing in its base directory :
 
-	make clean && make all
+    $ make clean && make all
 
 The scripts are placed in the local bin directory and is not copied in the rawdata-procedures main bin directory.
