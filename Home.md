@@ -32,7 +32,7 @@ The _rawdata-procedures_ comes with the following external dependencies :
 * __sshall (master)__ <[github repository](https://github.com/luxigo/sshall)>
 * __csps-suite alpha (master)__ <[github repository](https://github.com/niam-foxel/csps-suite)>
 
-Follow the provided compilation and installation procedures.
+Follow the compilation and installation procedures provided by each external dependency.
 
 ## Compilation
 
