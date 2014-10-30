@@ -22,6 +22,10 @@ The _rawdata-procedures_ has been developed under Ubuntu 14.04 LTS. You will nee
 * __libjpeg-turbo-progs__ 
 * __dcraw__
 
+After package installation, execute the command : 
+
+    # pip install exifread
+
 
 
 * __sshall__ <[github repository](https://github.com/luxigo/sshall)>
