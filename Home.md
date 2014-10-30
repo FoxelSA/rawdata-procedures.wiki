@@ -12,7 +12,7 @@ The _rawdata-procedures_ is currently in alpha (master). The master branch conta
 
 ## Dependencies
 
-The libcsps comes with the following dependencies : 
+The _rawdata-procedures_ comes with the following dependencies and has been developed under Ubuntu 14.04 : 
 
 * __GNU Bash__ <[Bash website](https://www.gnu.org/software/bash/bash.html)>
 
