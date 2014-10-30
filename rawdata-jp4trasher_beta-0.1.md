@@ -29,8 +29,11 @@ The _rawdata-jp4trasher_ script expect the following parameters :
 
 ## Demonstration
 
-    rawdata-jp4trasher --mount-point MOUNT --mac-address MAC \ 
-    --master-timestamp TIMESTAMP_M
+The standard usage of the script is illustrated as follows : 
+
+    rawdata-jp4trasher --mount-point /some/path/ \
+                       --mac-address AA:BB:CC:DD:EE:FF \ 
+                       --master-timestamp 1400686704
 
 ## Compilation
 
