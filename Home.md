@@ -28,8 +28,9 @@ After package installation, execute the command :
 
 The _rawdata-procedures_ comes with the following dependencies : 
 
+* __movie2dng (master)__ <[github repository](https://github.com/luxigo/Movie2DNG)>
 * __sshall__ <[github repository](https://github.com/luxigo/sshall)>
-* __csps-suite alpha (master@niam-foxel)__ <[github repository](https://github.com/niam-foxel/csps-suite)>
+* __csps-suite alpha (master)__ <[github repository](https://github.com/niam-foxel/csps-suite)>
 
 ## Compilation
 
