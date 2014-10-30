@@ -33,8 +33,11 @@ The _rawdata-jp4table_ script expect the following parameters :
 
 ## Demonstration
 
-    rawdata-jp4table --mount-point MOUNT --mac-address MAC \ 
-    --master-timestamp TIMESTAMP_M
+The standard usage of the script is illustrated as follows : 
+
+    rawdata-jp4table --mount-point /some/path/ \
+                     --mac-address AA:BB:CC:DD:EE:FF \ 
+                     --master-timestamp 1400686704
 
 ## Dependencies
 
