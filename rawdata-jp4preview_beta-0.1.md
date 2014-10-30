@@ -47,16 +47,6 @@ The standard usage of the script is illustrated as follows :
                        --mac-address AA:BB:CC:DD:EE:FF \ 
                        --master-timestamp 1400686704
 
-## Dependencies
-
-Open a terminal and execute the following commands to install required dependencies
-
-    sudo apt-get install imagemagick libjpeg-turbo-progs dcraw
-
-Also, follow this page to install movie2dng
-
-[http://wiki.elphel.com/index.php?title=Movie2dng](http://wiki.elphel.com/index.php?title=Movie2dng)
-
 ## Compilation
 
 The scripts can be moved to binaries directory using its specific makefile by simply typing in its base directory :
