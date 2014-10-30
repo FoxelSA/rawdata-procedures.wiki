@@ -32,8 +32,9 @@ The _rawdata-hardlink_ script expect the following parameters :
 
 The standard usage of the script is illustrated as follows : 
 
-    rawdata-hardlink --mount-point MOUNT --mac-address MAC \ 
-                     --master-timestamp TIMESTAMP_M
+    rawdata-hardlink --mount-point /some/path/ \
+                     --mac-address AA:BB:CC:DD:EE:FF \ 
+                     --master-timestamp 1400686704
 
 ## Compilation
 
