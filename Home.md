@@ -12,18 +12,18 @@ The _rawdata-procedures_ is currently in alpha (master). The master branch conta
 
 ## Dependencies
 
-The _rawdata-procedures_ comes with the following dependencies and has been developed under Ubuntu 14.04 LTS : 
+The _rawdata-procedures_ has been developed under Ubuntu 14.04 LTS. You will need to install the following packages : 
 
-* __bash__
-* __udev__
-* __fsck.ext2__
+* __inotify-tools__
 * __rsync__
-* __inotifywait__
-* __arp__
-* __wget__
-* __ssh__
-* __python__
-* __exifread__
+* __python (2.7.6)__
+* __python-pip__
+* __imagemagick__
+* __libjpeg-turbo-progs__ 
+* __dcraw__
+
+
+
 * __sshall__ <[github repository](https://github.com/luxigo/sshall)>
 * __csps-suite alpha (master@niam-foxel)__ <[github repository](https://github.com/niam-foxel/csps-suite)>
 
