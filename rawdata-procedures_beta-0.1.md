@@ -50,6 +50,10 @@ If the _--download_ switch is given, it is forbidden to specify a camera MAC add
 
 Because sub-scripts can expect more parameters, that are directly related to their task, this super-script ignore arguments and parameters that are different of those given above, but broadcast them to the called sub-scripts. Those arguments and parameters are summurized here : 
 
+    --no-split (switch)
+
+    This switch induce super-script to stop before mov file splitting.
+
     --no-debayer (swicth)
 
     This switch ask for gray-scale previews of jp4 images.
