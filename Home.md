@@ -12,7 +12,7 @@ The _rawdata-procedures_ is currently in alpha (master). The master branch conta
 
 ## Dependencies
 
-The _rawdata-procedures_ has been developed under Ubuntu 14.04 LTS. You will need to install the following packages : 
+The _rawdata-procedures_ has been validated for Ubuntu 14.04 LTS and comes with the following package dependencies : 
 
 * __inotify-tools__
 * __rsync__
@@ -22,15 +22,17 @@ The _rawdata-procedures_ has been developed under Ubuntu 14.04 LTS. You will nee
 * __libjpeg-turbo-progs__ 
 * __dcraw__
 
-After package installation, execute the command : 
+After packages installation, execute the command : 
 
     # pip install exifread
 
-The _rawdata-procedures_ comes with the following dependencies : 
+The _rawdata-procedures_ comes with the following external dependencies : 
 
 * __movie2dng (master)__ <[github repository](https://github.com/luxigo/Movie2DNG)>
 * __sshall (master)__ <[github repository](https://github.com/luxigo/sshall)>
 * __csps-suite alpha (master)__ <[github repository](https://github.com/niam-foxel/csps-suite)>
+
+Follow the provided compilation and installation procedures.
 
 ## Compilation
 
