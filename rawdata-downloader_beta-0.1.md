@@ -27,7 +27,7 @@ Before running rawdata-downloader for the first time for a given camera unit, yo
 
 This will create in the destination directory, a file named _&lt;mac_address>/info/rawdata-downloader/modules_ with a table allowing to match the _camera modules_ indexes with the _multiplexer / ssd_ index pairs and _ssd_ serial numbers.
 
-he standard usage of the script is illustrated as follows : 
+The standard usage of the script is illustrated as follows : 
 
     rawdata-downloader /some/path/
 
