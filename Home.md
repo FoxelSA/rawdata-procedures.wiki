@@ -26,7 +26,7 @@ After package installation, execute the command :
 
     # pip install exifread
 
-
+The _rawdata-procedures_ comes with the following dependencies : 
 
 * __sshall__ <[github repository](https://github.com/luxigo/sshall)>
 * __csps-suite alpha (master@niam-foxel)__ <[github repository](https://github.com/niam-foxel/csps-suite)>
