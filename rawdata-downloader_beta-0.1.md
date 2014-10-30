@@ -43,6 +43,6 @@ The scripts can be moved to binaries directory using its specific makefile by si
 
 The scripts are placed in the local bin directory and is not copied in the rawdata-procedures main bin directory.
 
-On the machine where you connect the eSATA cables, you must install rawdata-download and the udev rule at the system level with: 
+On the machine where you connect the eSATA cables, you must install rawdata-download and the udev rule at the system level with : 
   
     # make install-system-tools
