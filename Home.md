@@ -12,7 +12,7 @@ The _rawdata-procedures_ is currently in alpha (master). The master branch conta
 
 ## Dependencies
 
-The _rawdata-procedures_ comes with the following dependencies and has been developed under Ubuntu 14.04 : 
+The _rawdata-procedures_ comes with the following dependencies and has been developed under Ubuntu 14.04 LTS : 
 
 * __bash__
 * __udev__
