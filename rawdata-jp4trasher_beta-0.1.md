@@ -4,16 +4,28 @@ The _rawdata-jp4trasher_ script is used to edit rawdata-navigator.json produced 
 
 ## Usage
 
-    Usage: ./rawdata-jp4trasher [OPTIONS]
+The _rawdata-jp4trasher_ script expect the following parameters : 
 
-    [Required arguments]
-    -d --mount-point        Base mount directory
-    -m --mac-address        Camera MAC address
-    -t --master-timestamp   Master timestamp
+    --mount-point/-d       
 
-    [Optional arguments]
-    -o --output             Show STDOUT logs
-    -h --help               Show this message
+    This allows to specify the mount point of the standard data directory
+    structure on the local computer.
+
+    --mac-address/-m
+
+    This argument allows to specify the camera MAC address.
+
+    --master-timestamp/-t
+
+    This argument allows to specify the master allocation timestamp.
+
+    --output/-o
+
+    Show STDOUT logs.
+
+    --help/-h               
+
+    Shows script help.
 
 ## Demonstration
 
