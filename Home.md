@@ -38,7 +38,7 @@ Follow the compilation and installation procedures provided by each external dep
 
 To clone the repository, use the command : 
 
-    $ git clone git@github.com:FoxelSA/rawdata-procedures.git
+    $ git clone https://github.com/FoxelSA/rawdata-procedures.git
     $ cd rawdata-procedures
 
 To build the binaries directory using make, use the command : 
