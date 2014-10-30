@@ -31,14 +31,14 @@ The _rawdata-jp4trasher_ script expect the following parameters :
 
 The standard usage of the script is illustrated as follows : 
 
-    rawdata-jp4trasher --mount-point /some/path/ \
-                       --mac-address AA:BB:CC:DD:EE:FF \ 
-                       --master-timestamp 1400686704
+    $ rawdata-jp4trasher --mount-point /some/path/ \
+                         --mac-address AA:BB:CC:DD:EE:FF \ 
+                         --master-timestamp 1400686704
 
 ## Compilation
 
 The scripts can be moved to binaries directory using its specific makefile by simply typing in its base directory :
 
-	make clean && make all
+    $ make clean && make all
 
 The scripts are placed in the local bin directory and is not copied in the rawdata-procedures main bin directory.
