@@ -17,7 +17,15 @@ The _rawdata-downloader_ script expect the following parameters :
     This allows to specify the camera directory mount point of the standard
     data directory structure on the local computer.
 
+Default values can be modified by editing /etc/defaults/rawdata-downloader.
+
 ## Demonstration
+
+Before running rawdata-downloader for the first time for a given camera unit, you must run "build-modules-list" on the machine where the eSATA cables are connected:
+
+        build-modules-list <destination_path>
+
+This will create in the destination directory, a file named _&lt;mac_address>/info/rawdata-downloader/modules_ with a table allowing to match the _camera modules_ indexes with the _multiplexer / ssd_ index pairs and _ssd_ serial numbers.
 
 he standard usage of the script is illustrated as follows : 
 
@@ -48,15 +56,3 @@ On the machine where you connect the eSATA cables, you must install rawdata-down
 The rawdata-downlader script can be copied from the src/bin to the ./bin directory with :
 
         make install
-
-## Prerequisite
-
-Before running rawdata-downloader for the first time for a given camera unit, you must run "build-modules-list" on the machine where the eSATA cables are connected:
-
-        build-modules-list <destination_path>
-
-This will create in the destination directory, a file named _&lt;mac_address>/info/rawdata-downloader/modules_ with a table allowing to match the _camera modules_ indexes with the _multiplexer / ssd_ index pairs and _ssd_ serial numbers.
-
-## Configuration
-
-Default values can be modified by editing /etc/defaults/rawdata-downloader
