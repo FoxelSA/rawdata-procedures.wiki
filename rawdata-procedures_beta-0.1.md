@@ -67,20 +67,20 @@ Because sub-scripts can expect more parameters, that are directly related to the
 
 The standard usage of the script is illustrated as follows : 
 
-    rawdata-procedure --download
+    # rawdata-procedure --download
 
 This will performs all steps from raw download from the camera to the generation of the jp4 image previews. If the script have already been exectuted using : 
 
-    rawdata-procedure --download --no-split
+    # rawdata-procedure --download --no-split
 
 which stops the procedure before _mov_ files splitting, restarting of the procedure from last state is obtained using : 
 
-    rawdata-procedure --mac-address MAC --master-timestamp TIMESTAMP
+    $ rawdata-procedure --mac-address MAC --master-timestamp TIMESTAMP
 
 where _MAC_ and _TIMESTAMP_ are known from download procedure. If the restart command is given by : 
 
-    rawdata-procedure --mac-address MAC --master-timestamp TIMESTAMP_M \
-                      --segment-timestamp TIMESTAMP_S
+    $ rawdata-procedure --mac-address MAC --master-timestamp TIMESTAMP_M \
+                        --segment-timestamp TIMESTAMP_S
 
 the continuation of the procedure apply only on the specified (_TIMESTAMP_S_) segment allocation.
 
@@ -88,6 +88,6 @@ the continuation of the procedure apply only on the specified (_TIMESTAMP_S_) se
 
 The scripts can be moved to binaries directory using its specific makefile by simply typing in its base directory :
 
-	make clean && make all
+    $ make clean && make all
 
 The scripts are placed in the local bin directory and is not copied in the rawdata-procedures main bin directory.
