@@ -12,7 +12,7 @@ The _rawdata-procedures_ is currently in beta 0.1 (master). The master branch co
 
 ## Dependencies
 
-The _rawdata-procedures_ has been validated for Ubuntu 14.04 LTS and comes with the following package dependencies : 
+The _rawdata-procedures_ has been validated under Ubuntu 14.04 LTS and comes with the following package dependencies : 
 
 * __build-essential__
 * __inotify-tools__
@@ -25,13 +25,13 @@ The _rawdata-procedures_ has been validated for Ubuntu 14.04 LTS and comes with 
 * __dcraw__
 * __parallel__
 
-The _rawdata-procedures_ comes with the following external dependencies : 
+The _rawdata-procedures_ comes also with the following external dependencies : 
 
 * __movie2dng (master)__ <[github repository](https://github.com/luxigo/Movie2DNG)>
 * __sshall (master)__ <[github repository](https://github.com/luxigo/sshall)>
 * __csps-suite alpha (master)__ <[github repository](https://github.com/niam-foxel/csps-suite)>
 
-Follow the compilation and installation procedures provided by each external dependency.
+that have to be installed following their own documentation.
 
 ## Compilation
 
