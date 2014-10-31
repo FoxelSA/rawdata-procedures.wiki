@@ -18,7 +18,8 @@ The _rawdata-procedures_ has been validated for Ubuntu 14.04 LTS and comes with 
 * __inotify-tools__
 * __rsync__
 * __python (2.7.6)__
-* __python-pip__ and execute __# pip install exifread__
+* __python-pip__
+** __exifread__ (# pip install exifread)
 * __imagemagick__
 * __libjpeg-turbo-progs__ 
 * __dcraw__
