@@ -4,6 +4,9 @@ The _rawdata-procedures_ scripts suite is dedicated to camera raw data processin
 
 ## Presentation
 
+The script suite is architectured around a super-script that is responsible for sub-script calling in the order defined by the raw data procedure. The following page is explain how the super-script is used : 
+
+* [rawdata-procedures](rawdata-procedures_beta 0.1)
 
 
 ## Development
