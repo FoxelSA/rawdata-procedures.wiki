@@ -14,6 +14,7 @@ The _rawdata-procedures_ is currently in alpha (master). The master branch conta
 
 The _rawdata-procedures_ has been validated for Ubuntu 14.04 LTS and comes with the following package dependencies : 
 
+* __build-essential__
 * __inotify-tools__
 * __rsync__
 * __python (2.7.6)__
