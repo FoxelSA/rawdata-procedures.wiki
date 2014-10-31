@@ -19,15 +19,11 @@ The _rawdata-procedures_ has been validated for Ubuntu 14.04 LTS and comes with 
 * __rsync__
 * __python (2.7.6)__
 * __python-pip__
-** __exifread__ (# pip install exifread)
+* __exifread__ (# pip install exifread)
 * __imagemagick__
 * __libjpeg-turbo-progs__ 
 * __dcraw__
 * __parallel__
-
-Finish the package installation executing the command : 
-
-    # pip install exifread
 
 The _rawdata-procedures_ comes with the following external dependencies : 
 
