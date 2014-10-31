@@ -4,11 +4,11 @@ The _rawdata-procedures_ scripts suite is dedicated to camera raw data processin
 
 ## Presentation
 
-The _rawdata-procedures_ is currently in alpha (master). Documentation will be accessible with release 0.1 (v0.1) scheduled on November 7th 2014. The beta 0.1 (master) is scheduled on October 30th 2014.
+The _rawdata-procedures_ is currently in beta 0.1 (master). Documentation will be accessible with release 0.1 (v0.1) scheduled on November 7th 2014.
 
 ## Development
 
-The _rawdata-procedures_ is currently in alpha (master). The master branch contains the alpha version. Read the [development logs](Development) for more information and documentation about the current state of the master branch.
+The _rawdata-procedures_ is currently in beta 0.1 (master). The master branch contains the beta 0.1 version. Read the [development logs](Development) for more information and documentation about the current state of the master branch.
 
 ## Dependencies
 
