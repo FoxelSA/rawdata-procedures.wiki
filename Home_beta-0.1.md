@@ -18,6 +18,7 @@ The following pages gives access to the documentation that is related to each su
 * [rawdata-jp4trasher](rawdata-jp4trasher_beta 0.1) <br>
 * [rawdata-movsplit](rawdata-movsplit_beta 0.1)
 
+Each sub-script can be used separatly, without the super-script, in order to reprocess specific part of the overall procedure.
 
 ## Development
 
