@@ -8,6 +8,16 @@ The script suite is architectured around a super-script that is responsible for 
 
 * [rawdata-procedures](rawdata-procedures_beta 0.1)
 
+The following pages gives access to the documentation that is related to each sub-script that enter the procedure performed by the previous super-script : 
+
+* [rawdata-autoseg](rawdata-autoseg_beta 0.1) <br>
+* [rawdata-downloader](rawdata-downloader_beta 0.1) <br>
+* [rawdata-hardlink](rawdata-hardlink_beta 0.1) <br>
+* [rawdata-jp4preview](rawdata-jp4preview_beta 0.1) <br>
+* [rawdata-jp4table](rawdata-jp4table_beta 0.1) <br>
+* [rawdata-jp4trasher](rawdata-jp4trasher_beta 0.1) <br>
+* [rawdata-movsplit](rawdata-movsplit_beta 0.1)
+
 
 ## Development
 
