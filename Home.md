@@ -31,7 +31,7 @@ Finish the package installation executing the command :
 The _rawdata-procedures_ comes with the following external dependencies : 
 
 * __movie2dng (master)__ <[github repository](https://github.com/luxigo/Movie2DNG)>
-* __pycheckjpeg (master)__ <[](https://github.com/F0x06/pycheckjpeg)>
+* __pycheckjpeg (master)__ <[github repository](https://github.com/F0x06/pycheckjpeg)>
 * __sshall (master)__ <[github repository](https://github.com/luxigo/sshall)>
 * __csps-suite alpha (master)__ <[github repository](https://github.com/niam-foxel/csps-suite)>
 
