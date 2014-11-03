@@ -38,10 +38,12 @@ The _rawdata-procedures_ has been validated under Ubuntu 14.04 LTS and comes wit
 * __libjpeg-turbo-progs__ 
 * __dcraw__
 * __parallel__
+* __mencoder__
 
 The _rawdata-procedures_ comes also with the following external dependencies : 
 
 * __movie2dng (master)__ <[github repository](https://github.com/luxigo/Movie2DNG)>
+* __pycheckjpeg (master)__ <[github repository](https://github.com/F0x06/pycheckjpeg)>
 * __sshall (master)__ <[github repository](https://github.com/luxigo/sshall)>
 * __csps-suite alpha (master)__ <[github repository](https://github.com/niam-foxel/csps-suite)>
 
