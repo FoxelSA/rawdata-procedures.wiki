@@ -23,6 +23,7 @@ The _rawdata-procedures_ has been validated for Ubuntu 14.04 LTS and comes with 
 * __libjpeg-turbo-progs__ 
 * __dcraw__
 * __parallel__
+* __mencoder__
 
 Finish the package installation executing the command : 
 
