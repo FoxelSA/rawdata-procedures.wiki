@@ -1,10 +1,10 @@
-## Overview - rawdata-procedures (alpha)
+## Overview - rawdata-procedures beta 0.1 (master)
 
 The _rawdata-procedures_ scripts suite is dedicated to camera raw data processing. It allows to perform the necessary steps to download and prepare camera incomming data for more advenced processing. It includes raw data downloads from the device, the initial segmentation based on device logs and data preprocessing such as image extraction.
 
 ## Presentation
 
-The _rawdata-procedures_ is currently in beta 0.1 (master). Documentation will be accessible with release 0.1 (v0.1) scheduled on November 7th 2014.
+The _rawdata-procedures_ is currently in beta 0.1 (master). Documentation will be accessible with release 0.1 (v0.1) scheduled on 7th November 2014.
 
 ## Development
 
@@ -47,7 +47,7 @@ To clone the repository, use the command :
 
 To build the binaries directory using make, use the command : 
 
-    $ make clean && make all
+    $ make clean && make
 
 To install or uninstall the binaries on the local computer, use the command : 
 
