@@ -55,10 +55,11 @@ To clone the repository, use the command :
 
     $ git clone https://github.com/FoxelSA/rawdata-procedures.git
     $ cd rawdata-procedures
+    $ git checkout v1.0.0
 
 To build the binaries directory using make, use the command : 
 
-    $ make clean && make all
+    $ make clean && make
 
 To install or uninstall the binaries on the local computer, use the command : 
 
