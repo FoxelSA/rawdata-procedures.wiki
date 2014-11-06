@@ -1,4 +1,4 @@
-## Overview - rawdata-procedures beta 0.1 (master)
+## Overview - rawdata-procedures beta (master)
 
 The _rawdata-procedures_ scripts suite is dedicated to camera raw data processing. It allows to perform the necessary steps to download and prepare camera incomming data for more advenced processing. It includes raw data downloads from the device, the initial segmentation based on device logs and data preprocessing such as image extraction.
 
