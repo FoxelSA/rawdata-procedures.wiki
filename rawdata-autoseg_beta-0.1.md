@@ -39,6 +39,6 @@ the master allocation of the camera pointed by the given MAC address and by the 
 
 The scripts can be moved to binaries directory using its specific makefile by simply typing in its base directory :
 
-    $ make clean && make all
+    $ make clean && make
 
 The scripts are placed in the local bin directory and is not copied in the rawdata-procedures main bin directory.
