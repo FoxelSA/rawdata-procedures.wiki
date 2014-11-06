@@ -8,33 +8,32 @@ The _rawdata-procedures_ is currently in beta 0.1 (master). Documentation will b
 
 ## Development
 
-The _rawdata-procedures_ is currently in beta 0.1 (master). The master branch contains the beta 0.1 version. Read the [development logs](Development) for more information and documentation about the current state of the master branch.
+The _rawdata-procedures_ is currently in beta (master). The master branch contains the current beta version. Read the [development logs](Development) for more information and documentation about the current state of the master branch.
 
 ## Dependencies
 
-The _rawdata-procedures_ has been validated for Ubuntu 14.04 LTS and comes with the following package dependencies : 
+The _rawdata-procedures_ has been validated under Ubuntu 14.04 LTS and comes with the following package dependencies : 
 
 * __build-essential__
 * __inotify-tools__
 * __rsync__
 * __python (2.7.6)__
 * __python-pip__
+* __exifread__ using the following command `# pip install exifread`
 * __imagemagick__
 * __libjpeg-turbo-progs__ 
 * __dcraw__
 * __parallel__
 * __mencoder__
 
-Finish the package installation executing the command : 
-
-    # pip install exifread
-
-The _rawdata-procedures_ comes with the following external dependencies : 
+The _rawdata-procedures_ comes also with the following external dependencies : 
 
 * __movie2dng (master)__ <[github repository](https://github.com/luxigo/Movie2DNG)>
 * __pycheckjpeg (master)__ <[github repository](https://github.com/F0x06/pycheckjpeg)>
 * __sshall (master)__ <[github repository](https://github.com/luxigo/sshall)>
-* __csps-suite alpha (master)__ <[github repository](https://github.com/niam-foxel/csps-suite)>
+* __csps-suite beta (master)__ <[github repository](https://github.com/niam-foxel/csps-suite)>
+
+that have to be installed following their own documentation.
 
 Follow the compilation and installation procedures provided by each external dependency.
 
