@@ -2,9 +2,9 @@
 
 This page gives access to development history. It gives the added features according to the beta version that implemented them. It also provides the preliminary documentation of non-released features.
 
-**Beta 1.0 - Release 1.0 (v1.0.0)**
+**Beta 1.0 - Release 1.0 (v1.0)**
 
-* [Home page of release 1.0 (v1.0.0)](Home_beta 0.1)
+* [Home page of release 1.0 (v1.0)](Home_beta 0.1)
 * [rawdata-procedures](rawdata-procedures_beta 0.1)
 * [rawdata-autoseg](rawdata-autoseg_beta 0.1)
 * [rawdata-downloader](rawdata-downloader_beta 0.1)
