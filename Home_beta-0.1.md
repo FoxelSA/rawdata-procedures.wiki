@@ -1,4 +1,4 @@
-## Overview - rawdata-procedures 1.0 (v1.0.0)
+## Overview - rawdata-procedures 1.0 (v1.0)
 
 The _rawdata-procedures_ scripts suite is dedicated to camera raw data processing. It allows to perform the necessary steps to download and prepare camera incomming data for more advenced processing. It includes raw data downloads from the device, the initial segmentation based on device logs and data preprocessing such as image extraction.
 
