@@ -43,9 +43,9 @@ The _rawdata-procedures_ has been validated under Ubuntu 14.04 LTS and comes wit
 The _rawdata-procedures_ comes also with the following external dependencies : 
 
 * __movie2dng (master)__ <[github repository](https://github.com/luxigo/Movie2DNG)>
-* __pycheckjpeg (master)__ <[github repository](https://github.com/F0x06/pycheckjpeg)>
+* __pycheckjpeg 1.0 (v1.0.0)__ <[github repository](https://github.com/FoxelSA/pycheckjpeg)>
 * __sshall (master)__ <[github repository](https://github.com/luxigo/sshall)>
-* __csps-suite beta (master)__ <[github repository](https://github.com/niam-foxel/csps-suite)>
+* __csps-suite beta (master)__ <[github repository](https://github.com/FoxelSA/csps-suite)>
 
 that have to be installed following their own documentation.
 
