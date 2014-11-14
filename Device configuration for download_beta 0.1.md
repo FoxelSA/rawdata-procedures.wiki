@@ -14,7 +14,7 @@ To add procedures machine on the network, enter the following command on the ter
 
 ## System tools intallation
 
-Using the makefile of _rawdata-downloader_, the following command as to be executed :+1: 
+Using the makefile of _rawdata-downloader_, the following command as to be executed : 
 
     # make install-system-tools
 
