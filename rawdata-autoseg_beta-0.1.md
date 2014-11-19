@@ -28,7 +28,7 @@ The _rawdata-autoseg_ script expect the following parameters :
     --keep-intermediates (switch)
 
     This switch ask to keep intermediates files during auto-segmentation
-    process. Otherwise, those file are deleted.
+    process. Otherwise, those files are deleted.
 
 ## Demonstration
 
