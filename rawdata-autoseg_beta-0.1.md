@@ -25,7 +25,7 @@ The _rawdata-autoseg_ script expect the following parameters :
 
     This argument allows to specify the master allocation timestamp.
 
-    --keep-intermediates
+    --keep-intermediates (switch)
 
     This switch ask to keep intermediates file during auto-segmentation
     process.
