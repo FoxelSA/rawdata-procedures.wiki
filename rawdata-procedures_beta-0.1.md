@@ -58,6 +58,11 @@ Because sub-scripts can expect more parameters, that are directly related to the
 
     This switch ask for gray-scale previews of jp4 images.
 
+    --keep-intermediates (switch)
+
+    This switch ask to keep intermediates file during auto-segmentation
+    process.
+
 ## Demonstration
 
 The standard usage of the script is illustrated as follows : 
