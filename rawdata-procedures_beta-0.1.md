@@ -61,7 +61,7 @@ Because sub-scripts can expect more parameters, that are directly related to the
     --keep-intermediates (switch)
 
     This switch ask to keep intermediates files during auto-segmentation
-    process. Otherwise, those file are deleted.
+    process. Otherwise, those files are deleted.
 
 ## Demonstration
 
