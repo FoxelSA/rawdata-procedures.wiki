@@ -24,7 +24,7 @@ Each sub-script can be used separatly, without the super-script, in order to rep
 
 ## Development
 
-The _rawdata-procedures_ current release is 1.0 (v1.0.0). The master branch contains the current beta version. Read the [development logs](Development) for more information and documentation about the current state of the master branch.
+The _rawdata-procedures_ current release is 1.0 (v1.0). The master branch contains the current beta version. Read the [development logs](Development) for more information and documentation about the current state of the master branch.
 
 ## Dependencies
 
