@@ -12,6 +12,11 @@ The _rawdata-autoseg_ script expect the following parameters :
     necessary, even if a previous one was already performed with a 
     different master allocation directory content.
 
+    --keep-intermediates (switch)
+
+    This switch ask to keep intermediates files during auto-segmentation
+    process. Otherwise, those files are deleted.
+
     --mount-point
 
     This allows to specify the mount point of the standard data directory
@@ -24,11 +29,6 @@ The _rawdata-autoseg_ script expect the following parameters :
     --master-timestamp
 
     This argument allows to specify the master allocation timestamp.
-
-    --keep-intermediates (switch)
-
-    This switch ask to keep intermediates files during auto-segmentation
-    process. Otherwise, those files are deleted.
 
 ## Demonstration
 
