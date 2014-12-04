@@ -5,19 +5,3 @@ The _rawdata-procedures_ scripts suite is dedicated to camera raw data processin
 ## Presentation
 
 The _rawdata-procedures_ is currently in beta 1.0 (master). Documentation will be accessible with release 1.0 (v1.0) scheduled on December 12, 2014. Read the [development logs](Development) for more information and documentation about the current state of the master branch.
-
-## Compilation
-
-To clone the repository, use the command : 
-
-    $ git clone https://github.com/FoxelSA/rawdata-procedures.git
-    $ cd rawdata-procedures
-
-To build the binaries directory using make, use the command : 
-
-    $ make clean && make
-
-To install or uninstall the binaries on the local computer, use the command : 
-
-    # make install
-    # make uninstall
