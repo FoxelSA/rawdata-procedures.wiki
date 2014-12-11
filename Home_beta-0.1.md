@@ -47,7 +47,7 @@ The _rawdata-procedures_ comes also with the following external dependencies :
 * __movie2dng (master)__ <[github repository](https://github.com/luxigo/Movie2DNG)>
 * __pycheckjpeg 1.0.1__ <[github repository](https://github.com/FoxelSA/pycheckjpeg/tree/v1.0.1)>
 * __sshall (master)__ <[github repository](https://github.com/luxigo/sshall)>
-* __csps-suite beta 0.1 (@646cdf2b73)__ <[github repository](https://github.com/FoxelSA/csps-suite/tree/646cdf2b7389fb3fb457846acf36aa5352376845)>
+* __csps-suite beta (master)__ <[github repository](https://github.com/FoxelSA/csps-suite)>
 
 that have to be installed following their own documentation.
 
