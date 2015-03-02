@@ -17,6 +17,11 @@ The _rawdata-autoseg_ script expect the following parameters :
     This switch ask to keep intermediates files during auto-segmentation
     process. Otherwise, those files are deleted.
 
+    --avoid-audit (switch)
+
+    This switch allows to discare logs-files audits at each step of the
+    logs-files pre-processing for efficiency purpose.
+
     --mount-point
 
     This allows to specify the mount point of the standard data directory
