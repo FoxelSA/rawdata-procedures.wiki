@@ -19,8 +19,8 @@ The _rawdata-autoseg_ script expect the following parameters :
 
     --avoid-audit (switch)
 
-    This switch allows to discare logs-files audits at each step of the
-    logs-files pre-processing for efficiency purpose.
+    This switch allows to discare logs-files auditing at each step of the
+    logs-files pre-processing.
 
     --mount-point
 
