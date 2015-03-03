@@ -23,7 +23,7 @@ The _rawdata-jp4table_ script expect the following parameters :
 
     Use GNU parallel with specified number of threads (one MOV per thread).
 
-    --help -h               
+    --help               
 
     Shows script help.
 
