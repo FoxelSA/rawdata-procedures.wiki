@@ -22,9 +22,13 @@ Each sub-script can be used separatly, without the super-script, in order to rep
 
 * [Device configuration for download](Device configuration for download_beta 0.1)
 
-and for the jp4preview, jp4table and movsplit scripts, the following configuration as to be followed :
+For the jp4preview, jp4table and movsplit scripts, the following configuration as to be followed :
 
 * [GNU parallel configuration](GNU parallel configuration_beta 0.1)
+
+For the dbpusher script, the following configuration as to be followed :
+
+* [rawdata-dbpusher configuration](rawdata-dbpusher configuration_beta 0.1)
 
 ## Development
 
