@@ -15,17 +15,13 @@ The _rawdata-jp4table_ script expect the following parameters :
 
     This argument allows to specify the camera MAC address.
 
-    --master-timestamp -t
+    --master-timestamp
 
     This argument allows to specify the master allocation timestamp.
 
     --disk-threads
 
     Use GNU parallel with specified number of threads (one MOV per thread).
-
-    --output -o
-
-    Shows STDOUT logs.
 
     --help -h               
 
