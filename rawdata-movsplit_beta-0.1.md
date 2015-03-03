@@ -6,34 +6,30 @@ The _rawdata-movsplit_ script is used to split MOV files into JP4 files
 
 The _rawdata-movsplit_ script expect the following parameters : 
 
-    --mount-point -d       
+    --mount-point       
 
     This allows to specify the mount point of the standard data directory
     structure on the local computer.
 
-    --mac-address -m
+    --mac-address
 
     This argument allows to specify the camera MAC address.
 
-    --master-timestamp -t
+    --master-timestamp
 
     This argument allows to specify the master allocation timestamp.
 
-    --segment-timestamp -s
+    --segment-timestamp
 
     This argument allows to specify the segment allocation timestamp.
 
-    --threads
+    --disk-threads
 
-    Use GNU parallel with specified number of threads.
+    Use GNU parallel with specified number of threads (one MOV per thread).
 
     --no-split -n (switch)
 
     Exit the script.
-
-    --output -o
-
-    Show STDOUT logs.
 
     --help -h               
 
