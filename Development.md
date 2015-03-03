@@ -12,4 +12,5 @@ This page gives access to development history. It gives the added features docum
 * [rawdata-jp4preview](rawdata-jp4preview_beta 0.1)
 * [rawdata-jp4table](rawdata-jp4table_beta 0.1)
 * [rawdata-jp4trasher](rawdata-jp4trasher_beta 0.1)
+* [rawdata-dbpusher](rawdata-dbpusher_beta 0.1)
 * [rawdata-movsplit](rawdata-movsplit_beta 0.1)
