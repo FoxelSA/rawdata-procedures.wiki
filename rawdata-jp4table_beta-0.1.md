@@ -6,12 +6,12 @@ The _rawdata-jp4table_ script is used to create a relation table between JP4 fil
 
 The _rawdata-jp4table_ script expect the following parameters : 
 
-    --mount-point -d       
+    --mount-point       
 
     This allows to specify the mount point of the standard data directory
     structure on the local computer.
 
-    --mac-address -m
+    --mac-address
 
     This argument allows to specify the camera MAC address.
 
@@ -19,9 +19,9 @@ The _rawdata-jp4table_ script expect the following parameters :
 
     This argument allows to specify the master allocation timestamp.
 
-    --threads -j
+    --disk-threads
 
-    Use GNU parallel with specified number of threads.
+    Use GNU parallel with specified number of threads (one MOV per thread).
 
     --output -o
 
