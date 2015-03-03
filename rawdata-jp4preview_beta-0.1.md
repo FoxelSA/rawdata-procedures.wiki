@@ -31,9 +31,9 @@ The _rawdata-jp4preview_ script expect the following parameters :
 
     Exit the script.
 
-    --disk-threads
+    --cpu-threads
 
-    Use GNU parallel with specified number of threads (one MOV per thread).
+    Use GNU parallel with specified number of threads (one panorama per thread).
 
     --help -h               
 
