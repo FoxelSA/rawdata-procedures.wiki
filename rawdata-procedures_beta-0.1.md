@@ -2,13 +2,9 @@
 
 The _rawdata-procedures_ script is the central, or super-script, of the _rawdata-procedure_ scripts suite. Its role is to manage sub-scripts of the suite in order to perform cameras raw data processing.
 
-The procedure starts with camera raw data downloading in a temporary directory before to be moved in its master allocation. The camera MAC address and the master timestamp, which defines the master allocation, are retrieved during this procedure.
+The procedure starts with camera raw data downloading in their corresponding master allocation. The camera MAC address and the master timestamp, which defines the master allocation, are retrieved during this procedure.
 
-After that, auto-segmentation takes place in order to split the raw data in their natural segmentation defined by the camera logs-files. This procedure is then responsible for segment master allocation and segment allocations directories creation.
-
-The next step consists in creation of the map of the jp4 positions in their mov files. On this basis, the procedure continues with creation of hard-links to mov files in segment allocations in order to know, for each segments, which mov files have to be considered.
-
-The mov files splitting procedure occurs after hard-linking and proceed to jp4 file extraction in order to retrieve segment allocations images. Because of hardware, the next step is about incomplete camera record trashing in order to keep only jp4 files that are able to induce panoramas. The final step is jp4 image previews generation.
+After that, auto-segmentation takes place in order to split the raw data in their natural segmentation defined by the camera logs-files. This procedure is then responsible for auto-segments directory structure creation.
 
 ## Usage
 
@@ -62,6 +58,11 @@ Because sub-scripts can expect more parameters, that are directly related to the
 
     This switch ask to keep intermediates files during auto-segmentation
     process. Otherwise, those files are deleted.
+
+    --avoid-audit (switch)
+
+    This switch allows to discare logs-files auditing at each step of the
+    logs-files pre-processing.
 
 ## Demonstration
 
