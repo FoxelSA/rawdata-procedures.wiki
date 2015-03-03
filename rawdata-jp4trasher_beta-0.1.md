@@ -19,7 +19,7 @@ The _rawdata-jp4trasher_ script expect the following parameters :
 
     This argument allows to specify the master allocation timestamp.
 
-    --output -o
+    --output
 
     Show STDOUT logs.
 
