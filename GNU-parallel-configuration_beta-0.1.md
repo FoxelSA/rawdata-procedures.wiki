@@ -2,18 +2,15 @@
 Here you can find all needed informations to properly set-up GNU parallel on the network for the scripts.
 
 ## Config files location
+The files are located in
 
-rawdata-jp4preview
+    /(MOUNT POINT)/system/etc/ssh-configs/rawdata-procedures/
 
-    /(MOUNT POINT)/system/etc/ssh-configs/rawdata-procedures/rawdata-jp4preview.conf
+You have 3 config files in that folder
 
-rawdata-jp4table
-
-    /(MOUNT POINT)/system/etc/ssh-configs/rawdata-procedures/rawdata-jp4table.conf
-
-rawdata-movsplit
-
-    /(MOUNT POINT)/system/etc/ssh-configs/rawdata-procedures/rawdata-movsplit.conf
+* rawdata-jp4preview.conf
+* rawdata-jp4table.conf
+* rawdata-movsplit.conf
 
 ## Template
 The synthax are __threads__/__user__@__host__
