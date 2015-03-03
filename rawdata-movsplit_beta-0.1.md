@@ -31,7 +31,7 @@ The _rawdata-movsplit_ script expect the following parameters :
 
     Exit the script.
 
-    --help -h               
+    --help               
 
     Shows script help.
 
