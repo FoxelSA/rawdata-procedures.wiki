@@ -22,6 +22,10 @@ Each sub-script can be used separatly, without the super-script, in order to rep
 
 * [Device configuration for download](Device configuration for download_beta 0.1)
 
+and for the jp4preview, jp4table and movsplit scripts, the following configuration as to be followed :
+
+* [GNU parallel configuration](GNU parallel configuration_beta 0.1)
+
 ## Development
 
 The _rawdata-procedures_ current release is 1.0 (v1.0). The master branch contains the current beta version. Read the [development logs](Development) for more information and documentation about the current state of the master branch.
