@@ -27,7 +27,7 @@ The _rawdata-jp4trasher_ script expect the following parameters :
 
     Exit if not specified.
 
-    --help -h               
+    --help               
 
     Shows script help.
 
