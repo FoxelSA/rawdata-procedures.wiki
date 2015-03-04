@@ -43,6 +43,7 @@ The _rawdata-procedures_ has been validated under Ubuntu 14.04 LTS and comes wit
 * __rsync__
 * __python (2.7.6)__
 * __python-pip__
+* __python-mysqldb__
 * __exifread__ using the following command `# pip install exifread`
 * __imagemagick__
 * __libjpeg-turbo-progs__ 
