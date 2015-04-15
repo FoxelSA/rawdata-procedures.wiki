@@ -57,10 +57,9 @@ Secondarily its components allow you to run a script for all the specified camer
 
 The _rawdata-downloader_ script expect the following parameters : 
 
-    nothing (no argument script)
+    <mount_point>
 
-    This allows to specify the camera directory mount point of the standard
-    data directory structure on the local computer.
+    specifying the parent directory of the "camera" folder.
 
 Default values can be modified by editing /etc/defaults/rawdata-downloader.
 
@@ -79,6 +78,11 @@ Usage :
 On success, this will copy the modules content to a set of directories named &lt;mount_point>/rawdata/</_&lt;mac_address>/master/&lt;master_timestamp>/mov/&lt;module_index>/_ 
 
 Then the script will return &lt;_mac_address_> &lt;_master_timestamp_> on stdout.
+
+When successful backup is confirmed, you can format the camera hard disks with:
+ 
+   # process-modules -a format-module
+
 
 ## Build the project
 
