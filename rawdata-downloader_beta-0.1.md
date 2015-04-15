@@ -70,13 +70,13 @@ Before running rawdata-downloader for the first time for a given camera unit, yo
 
     # build-modules-list -m <mount_point>
 
-This will create in the <mount_point>/camera directory, a file named _&lt;mac_address>/rawdata-downloader/modules_ with a table allowing to match the _camera modules_ indexes with the _multiplexer / ssd_ index pairs and _ssd_ serial numbers.
+This will create in the &lt;mount_point>/camera directory, a file named _&lt;mac_address>/rawdata-downloader/modules_ with a table allowing to match the _camera modules_ indexes with the _multiplexer / ssd_ index pairs and _ssd_ serial numbers.
 
 The standard usage of the script is illustrated as follows : 
 
     # rawdata-downloader <mount_point>
 
-On success, this will a set of directories named <mount_point>/rawdata/</_&lt;mac_address>/master/&lt;master_timestamp>/mov/<module_index>_ that will receive the remote ssd contents.
+On success, this will a set of directories named &lt;mount_point>/rawdata/</_&lt;mac_address>/master/&lt;master_timestamp>/mov/<module_index>_ that will receive the remote ssd contents.
 
 Then the script will return on stdout the &lt;_mac_address_> from the master camera along with the &lt;_master_timestamp_>.
 
