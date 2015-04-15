@@ -4,7 +4,7 @@ This software must be installed by the superuser on the machine where you connec
 
 This software is primarily intended to download data from [Elphel PHG cameras](http://www.elphel.com) equipped with single or multiple eSATA multiplexers. 
 
-Secondarily its components allow you to run a script for all the specified camera modules (with process-modules), eg for reformatting the camera disks with "process-modules --all format-module"; or to request a specific disk to be activated by the multiplexer (with "connect-module <module_index>").
+Secondarily its components allow you to run a script for all the specified camera modules (with process-modules), eg for reformatting the camera disks (see below); or to request a specific disk to be activated by the multiplexer (see below).
 
 1. __build-modules-file__ must be run once for every new camera, to build the table of correspondences between modules, multiplexers, multiplexer disk indexes and hard disk serial numbers (used by command "connect-module" described below), with the help of an udev rule to handle hot-swapping.
 
@@ -51,6 +51,25 @@ Secondarily its components allow you to run a script for all the specified camer
     
 
 4. __connect-module__ ask the multiplexer to activate the eSATA connection for the specified module hard disk, with the help of an udev rule to handle hot-swapping,  using data previously collected by command "build-modules-file" (which is must be run once for all for each new camera)
+
+SYNOPSIS:
+       connect-module [OPTION ...] <camera_module_index>
+
+DESCRIPTION: 
+  
+       Request the Eysesis4PI esata multiplexer to activate the SSD related to
+       the specified camera module index, and return the device path.
+
+OPTIONS SUMMARY:
+
+       -h|--help                   display this
+       -v|--verbose                verbose output
+       -d|--debug                  enable debugging mode
+       -m|--mountpoint <path>      parent location of the 'camera' directory
+       -I|--baseip <base_ip>       base ip, defaults to 192.168.0
+       -i|--masterip <master_ip>   master camera ip, defaults to 221
+       -n|--nochecklist            dont check camera uptime first
+       <camera_module_index>       the camera module index wanted
 
 
 ## Usage
