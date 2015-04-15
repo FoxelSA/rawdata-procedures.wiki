@@ -52,15 +52,16 @@ Secondarily its components allow you to run a script for all the specified camer
 
 4. __connect-module__ ask the multiplexer to activate the eSATA connection for the specified module hard disk, with the help of an udev rule to handle hot-swapping,  using data previously collected by command "build-modules-file" (which is must be run once for all for each new camera)
 
-SYNOPSIS:
+  SYNOPSIS:
+
        connect-module [OPTION ...] <camera_module_index>
 
-DESCRIPTION: 
+  DESCRIPTION: 
   
        Request the Eysesis4PI esata multiplexer to activate the SSD related to
        the specified camera module index, and return the device path.
 
-OPTIONS SUMMARY:
+  OPTIONS SUMMARY:
 
        -h|--help                   display this
        -v|--verbose                verbose output
@@ -100,7 +101,7 @@ Then the script will return &lt;_mac_address_> &lt;_master_timestamp_> on stdout
 
 When successful backup is confirmed, you can format the camera hard disks with:
  
-   # process-modules -a format-module
+    # process-modules -a format-module
 
 
 ## Build the project
