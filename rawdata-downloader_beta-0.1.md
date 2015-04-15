@@ -72,7 +72,7 @@ Before running rawdata-downloader for the first time for a given camera unit, yo
 
 This will create a file named _&lt;mount_point>/camera/&lt;mac_address>/rawdata-downloader/modules_ with the table allowing to match the _camera modules_ indexes with the _multiplexer / ssd_ index pairs and _ssd_ serial numbers.
 
-The standard usage of the script is illustrated as follows : 
+Usage : 
 
     # rawdata-downloader <mount_point>
 
