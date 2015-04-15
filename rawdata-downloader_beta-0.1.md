@@ -76,7 +76,7 @@ The standard usage of the script is illustrated as follows :
 
     # rawdata-downloader <mount_point>
 
-On success, this will a set of directories named &lt;mount_point>/rawdata/</_&lt;mac_address>/master/&lt;master_timestamp>/mov/<module_index>_ that will receive the remote ssd contents.
+On success, this will copy the modules content to a set of directories named &lt;mount_point>/rawdata/</_&lt;mac_address>/master/&lt;master_timestamp>/mov/&lt;module_index>_ 
 
 Then the script will return on stdout the &lt;_mac_address_> from the master camera along with the &lt;_master_timestamp_>.
 
