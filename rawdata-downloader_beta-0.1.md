@@ -53,7 +53,6 @@ Secondarily its components allow you to run a script for all the specified camer
 4. __connect-module__ ask the multiplexer to activate the eSATA connection for the specified module hard disk, with the help of an udev rule to handle hot-swapping,  using data previously collected by command "build-modules-file" (which is must be run once for all for each new camera)
 
 
-
 ## Usage
 
 The _rawdata-downloader_ script expect the following parameters : 
@@ -71,23 +70,21 @@ Before running rawdata-downloader for the first time for a given camera unit, yo
 
     # build-modules-list -m <mount_point>
 
-This will create in the destination directory, a file named _&lt;mac_address>/rawdata-downloader/modules_ with a table allowing to match the _camera modules_ indexes with the _multiplexer / ssd_ index pairs and _ssd_ serial numbers.
+This will create in the <mount_point>/camera directory, a file named _&lt;mac_address>/rawdata-downloader/modules_ with a table allowing to match the _camera modules_ indexes with the _multiplexer / ssd_ index pairs and _ssd_ serial numbers.
 
 The standard usage of the script is illustrated as follows : 
 
     # rawdata-downloader <mount_point>
 
-where <mount_point> is the directory containing the camera directory of the standard directory structure. On success, this will create in the destination directory, a set of folders named _&lt;mac_address>/raw/sync/&lt;oldest_timestamp>/_ that will receive the remote ssd contents.
+On success, this will a set of directories named <mount_point>/rawdata/</_&lt;mac_address>/master/&lt;master_timestamp>/mov/<module_index>_ that will receive the remote ssd contents.
 
 Then the script will return on stdout the &lt;_mac_address_> from the master camera along with the &lt;_master_timestamp_>.
 
-## Compilation
+## Build the project
 
-The scripts can be moved to binaries directory using its specific makefile by simply typing in its base directory :
+The scripts can be moved to the ./bin directory with :
 
     $ make clean && make
-
-The scripts are placed in the local bin directory and is not copied in the rawdata-procedures main bin directory.
 
 On the machine where you connect the eSATA cables, you must install the udev related files at the system level with : 
   
