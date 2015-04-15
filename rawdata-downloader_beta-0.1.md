@@ -8,46 +8,46 @@ Secondarily its components allow you to run a script for all the specified camer
 
 1. __build-modules-file__ must be run once for every new camera, to build the table of correspondences between modules, multiplexers, multiplexer disk indexes and hard disk serial numbers (used by command "connect-module" described below), with the help of an udev rule to handle hot-swapping.
 
-    SYNOPSIS: 
+      SYNOPSIS: 
+           
+        build-modules-file [OPTION ...]
          
-      build-modules-file [OPTION ...]
-       
-    DESCRIPTION:  
-         
-      Source the specified script for every Eyesis4PI module specified
-         
-    OPTIONS SUMMARY:     
-         
-      -h|--help                   display this
-      -v|--verbose                verbose output
-      -m|--mountpoint <path>      parent location of the 'camera' directory
-      -I|--baseip <base_ip>       base ip, defaults to 192.168.0
-      -i|--masterip <master_ip>   master camera ip, defaults to 221
-      -d|--debug                  debug mode
-      -p|--proc                   hotswap using proc
+      DESCRIPTION:  
+           
+        Source the specified script for every Eyesis4PI module specified
+           
+      OPTIONS SUMMARY:     
+           
+        -h|--help                   display this
+        -v|--verbose                verbose output
+        -m|--mountpoint <path>      parent location of the 'camera' directory
+        -I|--baseip <base_ip>       base ip, defaults to 192.168.0
+        -i|--masterip <master_ip>   master camera ip, defaults to 221
+        -d|--debug                  debug mode
+        -p|--proc                   hotswap using proc
     
 2. __rawdata-downloader__ (run in the context of the rawdata-procedures super-script) will run the "backup-module" script using the "process-modules" command, and set the target directories permissions. On success, the MAC address from the master camera and the master timestamp will be returned on stdout.
 3. __process-modules__ This command will run the specified script for every Eyesis4PI module specified. This is the script that actually performs the rsync when given "backup-module" as parameter, and that allows you to reformat the disks when given "format-module" as parameter.
 
     SYNOPSIS:
 
-      process-modules [OPTION ...] <script> [ -a|--all | <module_index> ...]"
+        process-modules [OPTION ...] <script> [ -a|--all | <module_index> ...]"
     
     DESCRIPTION: 
       
-      Source the specified script for every Eyesis4PI module specified
+        Source the specified script for every Eyesis4PI module specified
 
     OPTIONS SUMMARY:
     
-      -h|--help                   display this
-      -v|--verbose                verbose output
-      -m|--mountpoint <path>      parent location of the 'camera' directory
-      -I|--baseip <base_ip>       base ip, defaults to 192.168.0
-      -i|--masterip <master_ip>   master camera ip, defaults to 221
-      -a|--all                    process all modules
-      -d|--debug                  debug mode
-      <script>                    script to be sourced
-      <module_index>              camera module index (mutually exclusive with option -a)
+        -h|--help                   display this
+        -v|--verbose                verbose output
+        -m|--mountpoint <path>      parent location of the 'camera' directory
+        -I|--baseip <base_ip>       base ip, defaults to 192.168.0
+        -i|--masterip <master_ip>   master camera ip, defaults to 221
+        -a|--all                    process all modules
+        -d|--debug                  debug mode
+        <script>                    script to be sourced
+        <module_index>              camera module index (mutually exclusive with option -a)
     
 
 4. __connect-module__ ask the multiplexer to activate the eSATA connection for the specified module hard disk, with the help of an udev rule to handle hot-swapping,  using data previously collected by command "build-modules-file" (which is must be run once for all for each new camera)
