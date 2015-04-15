@@ -1,6 +1,6 @@
 ## Overview
 
-The _rawdata-jp4trasher_ script is used to edit rawdata-navigator.json produced by csps and flag timestamps as 'trashed' or 'validated' if all jp4 modules are present based on the relation table produced by _rawdata-jp4table_
+The _rawdata-jp4trasher_ script is used to edit rawdata-navigator.json produced by csps and flag timestamps as 'trash', 'valid' or 'corrupt' if all jp4 modules are present based on the relation table produced by _rawdata-jp4table_
 
 ## Usage
 
