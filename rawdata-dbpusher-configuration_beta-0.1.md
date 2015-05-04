@@ -32,61 +32,61 @@ SET SQL_MODE = "NO_AUTO_VALUE_ON_ZERO";
 SET time_zone = "+00:00";
 
 --
--- Table structure for table `camera`
+-- Base de données :  `DAV`
+--
+
+-- --------------------------------------------------------
+
+--
+-- Structure de la table `camera`
 --
 
 CREATE TABLE IF NOT EXISTS `camera` (
-  `id` smallint(5) unsigned NOT NULL AUTO_INCREMENT,
+  `id` smallint(5) unsigned NOT NULL,
   `model_id` smallint(5) unsigned NOT NULL,
-  `mac` char(17) CHARACTER SET ascii NOT NULL,
-  PRIMARY KEY (`id`),
-  UNIQUE KEY `mac` (`mac`),
-  KEY `model_id` (`model_id`)
-) ENGINE=InnoDB  DEFAULT CHARSET=utf8 AUTO_INCREMENT=1 ;
+  `mac` char(17) CHARACTER SET ascii NOT NULL
+) ENGINE=InnoDB AUTO_INCREMENT=1 DEFAULT CHARSET=utf8;
 
 -- --------------------------------------------------------
 
 --
--- Table structure for table `camera_model`
+-- Structure de la table `camera_model`
 --
 
 CREATE TABLE IF NOT EXISTS `camera_model` (
-  `id` smallint(5) unsigned NOT NULL AUTO_INCREMENT,
+  `id` smallint(5) unsigned NOT NULL,
   `type_id` smallint(5) unsigned NOT NULL,
   `model` varchar(64) CHARACTER SET ascii NOT NULL,
-  `name` varchar(128) NOT NULL,
-  PRIMARY KEY (`id`),
-  UNIQUE KEY `model` (`model`),
-  KEY `type_id` (`type_id`)
-) ENGINE=InnoDB DEFAULT CHARSET=utf8 AUTO_INCREMENT=1 ;
+  `name` varchar(128) NOT NULL
+) ENGINE=InnoDB AUTO_INCREMENT=1 DEFAULT CHARSET=utf8;
 
 -- --------------------------------------------------------
 
 --
--- Table structure for table `camera_type`
+-- Structure de la table `camera_type`
 --
 
 CREATE TABLE IF NOT EXISTS `camera_type` (
-  `id` smallint(5) unsigned NOT NULL AUTO_INCREMENT,
+  `id` smallint(5) unsigned NOT NULL,
   `type` varchar(64) CHARACTER SET ascii NOT NULL,
-  `name` varchar(128) NOT NULL,
-  PRIMARY KEY (`id`),
-  UNIQUE KEY `type` (`type`)
-) ENGINE=InnoDB DEFAULT CHARSET=utf8 AUTO_INCREMENT=1 ;
+  `name` varchar(128) NOT NULL
+) ENGINE=InnoDB AUTO_INCREMENT=1 DEFAULT CHARSET=utf8;
 
 -- --------------------------------------------------------
 
 --
--- Table structure for table `pose`
+-- Structure de la table `pose`
 --
 
 CREATE TABLE IF NOT EXISTS `pose` (
-  `id` bigint(20) unsigned NOT NULL AUTO_INCREMENT,
+  `id` bigint(20) unsigned NOT NULL,
   `segment_id` int(10) unsigned NOT NULL,
+  `segment_index` mediumint(8) unsigned NOT NULL,
   `timestamp_sec` int(10) unsigned NOT NULL,
   `timestamp_usec` mediumint(6) unsigned NOT NULL,
   `flag_still` tinyint(1) unsigned NOT NULL,
   `flag_errcode` tinyint(1) unsigned NOT NULL,
+  `flag_valid` tinyint(1) unsigned DEFAULT '0',
   `position_robustness` float unsigned DEFAULT NULL,
   `position_geo` geometry NOT NULL,
   `position_altitude` double NOT NULL,
@@ -99,55 +99,106 @@ CREATE TABLE IF NOT EXISTS `pose` (
   `orientation_rotation_12` double NOT NULL,
   `orientation_rotation_20` double NOT NULL,
   `orientation_rotation_21` double NOT NULL,
-  `orientation_rotation_22` double NOT NULL,
-  PRIMARY KEY (`id`),
-  KEY `segment_id` (`segment_id`),
-  KEY `timestamp_sec` (`timestamp_sec`),
-  KEY `flag_still` (`flag_still`),
-  KEY `flag_errcode` (`flag_errcode`),
-  SPATIAL KEY `position_geo` (`position_geo`)
-) ENGINE=MyISAM  DEFAULT CHARSET=utf8 AUTO_INCREMENT=1 ;
+  `orientation_rotation_22` double NOT NULL
+) ENGINE=MyISAM AUTO_INCREMENT=1 DEFAULT CHARSET=utf8;
 
 -- --------------------------------------------------------
 
 --
--- Table structure for table `segment`
+-- Structure de la table `segment`
 --
 
 CREATE TABLE IF NOT EXISTS `segment` (
-  `id` int(10) unsigned NOT NULL AUTO_INCREMENT,
+  `id` int(10) unsigned NOT NULL,
   `camera_id` smallint(5) unsigned NOT NULL,
   `timestamp_master` int(10) unsigned NOT NULL,
   `timestamp_segment` int(10) unsigned NOT NULL,
   `flag_split` tinyint(1) unsigned NOT NULL,
-  `flag_preview` tinyint(1) unsigned NOT NULL,
-  PRIMARY KEY (`id`),
-  UNIQUE KEY `camera_id_master_segment` (`camera_id`,`timestamp_master`,`timestamp_segment`),
-  KEY `camera_id` (`camera_id`),
-  KEY `timestamp_master` (`timestamp_master`),
-  KEY `timestamp_segment` (`timestamp_segment`),
-  KEY `flag_split` (`flag_split`)
-) ENGINE=InnoDB  DEFAULT CHARSET=utf8 AUTO_INCREMENT=1 ;
+  `flag_preview` tinyint(1) unsigned NOT NULL
+) ENGINE=InnoDB AUTO_INCREMENT=1 DEFAULT CHARSET=utf8;
 
 --
--- Constraints for dumped tables
+-- Index pour les tables exportées
 --
 
 --
--- Constraints for table `camera`
+-- Index pour la table `camera`
 --
 ALTER TABLE `camera`
-  ADD CONSTRAINT `camera_model_id_fk` FOREIGN KEY (`model_id`) REFERENCES `camera_model` (`id`);
+  ADD PRIMARY KEY (`id`), ADD UNIQUE KEY `mac` (`mac`), ADD KEY `model_id` (`model_id`);
 
 --
--- Constraints for table `camera_model`
+-- Index pour la table `camera_model`
 --
 ALTER TABLE `camera_model`
-  ADD CONSTRAINT `model_type_id_fk` FOREIGN KEY (`type_id`) REFERENCES `camera_type` (`id`);
+  ADD PRIMARY KEY (`id`), ADD UNIQUE KEY `model` (`model`), ADD KEY `type_id` (`type_id`);
 
 --
--- Constraints for table `segment`
+-- Index pour la table `camera_type`
+--
+ALTER TABLE `camera_type`
+  ADD PRIMARY KEY (`id`), ADD UNIQUE KEY `type` (`type`);
+
+--
+-- Index pour la table `pose`
+--
+ALTER TABLE `pose`
+  ADD PRIMARY KEY (`id`), ADD KEY `segment_id` (`segment_id`), ADD KEY `timestamp_sec` (`timestamp_sec`), ADD KEY `flag_still` (`flag_still`), ADD KEY `flag_errcode` (`flag_errcode`), ADD SPATIAL KEY `position_geo` (`position_geo`), ADD KEY `segment_index` (`segment_index`), ADD KEY `flag_valid` (`flag_valid`);
+
+--
+-- Index pour la table `segment`
 --
 ALTER TABLE `segment`
-  ADD CONSTRAINT `segment_camera_id_fk` FOREIGN KEY (`camera_id`) REFERENCES `camera` (`id`);
+  ADD PRIMARY KEY (`id`), ADD UNIQUE KEY `camera_id_master_segment` (`camera_id`,`timestamp_master`,`timestamp_segment`), ADD KEY `camera_id` (`camera_id`), ADD KEY `timestamp_master` (`timestamp_master`), ADD KEY `timestamp_segment` (`timestamp_segment`), ADD KEY `flag_split` (`flag_split`);
+
+--
+-- AUTO_INCREMENT pour les tables exportées
+--
+
+--
+-- AUTO_INCREMENT pour la table `camera`
+--
+ALTER TABLE `camera`
+  MODIFY `id` smallint(5) unsigned NOT NULL AUTO_INCREMENT,AUTO_INCREMENT=1;
+--
+-- AUTO_INCREMENT pour la table `camera_model`
+--
+ALTER TABLE `camera_model`
+  MODIFY `id` smallint(5) unsigned NOT NULL AUTO_INCREMENT,AUTO_INCREMENT=1;
+--
+-- AUTO_INCREMENT pour la table `camera_type`
+--
+ALTER TABLE `camera_type`
+  MODIFY `id` smallint(5) unsigned NOT NULL AUTO_INCREMENT,AUTO_INCREMENT=1;
+--
+-- AUTO_INCREMENT pour la table `pose`
+--
+ALTER TABLE `pose`
+  MODIFY `id` bigint(20) unsigned NOT NULL AUTO_INCREMENT,AUTO_INCREMENT=1;
+--
+-- AUTO_INCREMENT pour la table `segment`
+--
+ALTER TABLE `segment`
+  MODIFY `id` int(10) unsigned NOT NULL AUTO_INCREMENT,AUTO_INCREMENT=1;
+--
+-- Contraintes pour les tables exportées
+--
+
+--
+-- Contraintes pour la table `camera`
+--
+ALTER TABLE `camera`
+ADD CONSTRAINT `camera_model_id_fk` FOREIGN KEY (`model_id`) REFERENCES `camera_model` (`id`);
+
+--
+-- Contraintes pour la table `camera_model`
+--
+ALTER TABLE `camera_model`
+ADD CONSTRAINT `model_type_id_fk` FOREIGN KEY (`type_id`) REFERENCES `camera_type` (`id`);
+
+--
+-- Contraintes pour la table `segment`
+--
+ALTER TABLE `segment`
+ADD CONSTRAINT `segment_camera_id_fk` FOREIGN KEY (`camera_id`) REFERENCES `camera` (`id`);
 ```
