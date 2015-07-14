@@ -50,6 +50,7 @@ The _rawdata-procedures_ has been validated under Ubuntu 14.04 LTS and comes wit
 * __dcraw__
 * __parallel__
 * __mencoder__
+* __libraw-bin__
 
 The _rawdata-procedures_ comes also with the following external dependencies : 
 
