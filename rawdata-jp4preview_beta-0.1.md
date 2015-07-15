@@ -23,13 +23,25 @@ The _rawdata-jp4preview_ script expect the following parameters :
 
     This argument allows to specify the segment allocation timestamp.
 
+    --no-split (switch)
+
+    Exit the script.
+
     --no-debayer (switch)
 
     This switch ask for gray-scale previews of jp4 images.
 
-    --no-split (switch)
+    --write-tiles
 
-    Exit the script.
+    Write full resolution sensor tiles
+
+    --full-previews
+
+     Write full resolution previews and 4K videos
+
+    --force
+    
+    Bypass preview flag in JSON
 
     --cpu-threads
 
