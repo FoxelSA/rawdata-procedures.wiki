@@ -37,7 +37,7 @@ The _rawdata-jp4preview_ script expect the following parameters :
 
     --full-previews
 
-     Write full resolution previews and 4K videos
+    Write full resolution previews and 4K videos
 
     --force
     
