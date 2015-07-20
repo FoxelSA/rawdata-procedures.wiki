@@ -1,6 +1,6 @@
 ## Overview
 
-The _rawdata-downloader_ script is used to download raw data from camera.
+The _rawdata-downloader_ script is used to download raw data from cameras.
 
 ## Usage
 
