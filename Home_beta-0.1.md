@@ -32,7 +32,7 @@ For the dbpusher script, the following configuration as to be followed :
 
 ## Development
 
-The _rawdata-procedures_ current release is 1.0 (v1.0). The master branch contains the current beta version. Read the [development logs](Development) for more information and documentation about the current state of the master branch.
+The _rawdata-procedures_ current release is 1.0.1 (v1.0.1). The master branch contains the current beta version. Read the [development logs](Development) for more information and documentation about the current state of the master branch.
 
 ## Dependencies
 
