@@ -12,10 +12,8 @@ To add procedures machine on the network, enter the following command on the ter
 
     sudo ifconfig eth0:1 192.168.0.xxx
 
-## System tools intallation
+## Local folders setup
 
-Using the makefile of _rawdata-downloader_, the following command as to be executed : 
+_rawdata-downloader_ need the folder /mnt/rawdata-downloader/ to mount camera disks on it
 
-    # make install-system-tools
-
-at first installation on a given device.
+    # sudo mkdir /mnt/rawdata-downloader/
