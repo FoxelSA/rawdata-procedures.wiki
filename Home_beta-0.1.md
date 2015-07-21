@@ -39,7 +39,6 @@ The _rawdata-procedures_ current release is 1.0 (v1.0). The master branch contai
 The _rawdata-procedures_ has been validated under Ubuntu 14.04 LTS and comes with the following package dependencies : 
 
 * __build-essential__
-* __inotify-tools__
 * __rsync__
 * __python (2.7.6)__
 * __python-pip__
@@ -56,7 +55,6 @@ The _rawdata-procedures_ comes also with the following external dependencies :
 
 * __movie2dng (1.0)__ <[github repository](https://github.com/FoxelSA/movie2dng/tree/v1.0.0)>
 * __pycheckjpeg 1.0.1__ <[github repository](https://github.com/FoxelSA/pycheckjpeg/tree/v1.0.1)>
-* __sshall (master)__ <[github repository](https://github.com/luxigo/sshall)>
 * __csps-suite 0.4.1__ <[github repository](https://github.com/FoxelSA/csps-suite/tree/v0.4.1)>
 
 that have to be installed following their own documentation.
@@ -67,7 +65,7 @@ To clone the repository, use the command :
 
     $ git clone https://github.com/FoxelSA/rawdata-procedures.git
     $ cd rawdata-procedures
-    $ git checkout v1.0
+    $ git checkout v1.0.1
 
 To build the binaries directory using make, use the command : 
 
