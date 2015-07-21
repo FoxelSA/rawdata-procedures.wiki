@@ -14,6 +14,6 @@ To add procedures machine on the network, enter the following command on the ter
 
 ## Local folders setup
 
-_rawdata-downloader_ need the folder /mnt/rawdata-downloader/ to mount camera disks on it
+_rawdata-downloader_ need the folder /mnt/rawdata-downloader/ to mount camera disks
 
     # sudo mkdir /mnt/rawdata-downloader/
