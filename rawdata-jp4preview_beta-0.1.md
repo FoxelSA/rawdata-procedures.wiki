@@ -27,10 +27,6 @@ The _rawdata-jp4preview_ script expect the following parameters :
 
     Exit the script.
 
-    --no-debayer (switch)
-
-    This switch ask for gray-scale previews of jp4 images.
-
     --write-tiles
 
     Write full resolution sensor tiles
