@@ -25,6 +25,10 @@ The _rawdata-downloader_ script expect the following parameters :
 
     Format camera after download (implies --verify before)
 
+    --force-format
+
+    Format camera without verification [DANGEROUS]
+
     --help               
 
     Shows script help.
