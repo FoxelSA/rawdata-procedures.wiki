@@ -6,26 +6,27 @@ The _rawdata-autoseg_ sub-script is responsible of proceeding to master allocati
 
 The _rawdata-autoseg_ script expect the following parameters : 
 
-    --download (switch)
+    --download/--snapshot (switch)
 
-    If this switch is given, the script knows that a segmentation is
-    necessary, even if a previous one was already performed with a 
-    different master allocation directory content.
+    If one of those switch is given, the script knows that a
+    segmentation is necessary, even if a previous one was already
+    performed with a different master allocation directory content.
+    Those switch cannot be given at the same time.
 
     --keep-intermediates (switch)
 
-    This switch ask to keep intermediates files during auto-segmentation
-    process. Otherwise, those files are deleted.
+    This switch ask to keep intermediates files during auto-
+    segmentation process. Otherwise, those files are deleted.
 
     --avoid-audit (switch)
 
-    This switch allows to discare logs-files auditing at each step of the
-    logs-files pre-processing.
+    This switch allows to discare logs-files auditing at each step
+    of the logs-files pre-processing.
 
     --mount-point
 
-    This allows to specify the mount point of the standard data directory
-    structure on the local computer.
+    This allows to specify the mount point of the standard data
+    directory structure on the local computer.
 
     --mac-address
 
